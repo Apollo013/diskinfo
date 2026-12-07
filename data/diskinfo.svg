@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Festplatten-Symbol für diskinfo -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a6472"/>
+      <stop offset="1" stop-color="#3a4150"/>
+    </linearGradient>
+    <linearGradient id="platter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fa3bf"/>
+      <stop offset="1" stop-color="#5d7290"/>
+    </linearGradient>
+  </defs>
+  <!-- Gehäuse -->
+  <rect x="6" y="14" width="52" height="36" rx="6" fill="url(#body)" stroke="#22262e" stroke-width="2"/>
+  <!-- Frontblende -->
+  <rect x="10" y="18" width="44" height="28" rx="4" fill="#2b303b"/>
+  <!-- Platter -->
+  <circle cx="32" cy="32" r="11" fill="url(#platter)" stroke="#2b303b" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="4" fill="#2b303b"/>
+  <!-- Aktivitäts-LED -->
+  <circle cx="48" cy="22" r="2.5" fill="#4ade80"/>
+  <!-- Status-Balken (Grün = gesund) -->
+  <rect x="14" y="40" width="22" height="3" rx="1.5" fill="#4ade80"/>
+  <!-- Anschluss rechts -->
+  <rect x="58" y="24" width="4" height="16" rx="1" fill="#22262e"/>
+</svg>

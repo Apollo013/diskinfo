@@ -1,0 +1,1217 @@
+# Chinese translations for diskinfo.
+# Copyright (C) 2026 Diskinfo Project
+# This file is distributed under the same license as the diskinfo package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: diskinfo 1.0.13\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 03:17+0100\n"
+"PO-Revision-Date: 2026-11-22 00:30+0100\n"
+"Last-Translator: Diskinfo Project\n"
+"Language-Team: Chinese <zh_CN@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/diskinfo/backend.py:135
+msgid "NVMe"
+msgstr "NVMe"
+
+#: src/diskinfo/backend.py:161 src/diskinfo/smart/ata.py:676
+#: src/diskinfo/smart/ata.py:678
+msgid "not supported"
+msgstr "不支持"
+
+#: src/diskinfo/backend.py:190
+msgid "HDD"
+msgstr "HDD"
+
+#: src/diskinfo/backend.py:264 src/diskinfo/backend.py:270
+msgid "Unknown"
+msgstr "未知"
+
+#: src/diskinfo/backend.py:268 src/diskinfo/smart/model.py:136
+msgid "Good"
+msgstr "良好"
+
+#: src/diskinfo/backend.py:268 src/diskinfo/smart/model.py:137
+msgid "Caution"
+msgstr "注意"
+
+#: src/diskinfo/backend.py:269 src/diskinfo/smart/model.py:138
+msgid "Bad"
+msgstr "不良"
+
+#: src/diskinfo/cli.py:25
+msgid "Overview of physical disks and their partitions."
+msgstr "物理磁盘及其分区概览。"
+
+#: src/diskinfo/cli.py:26
+msgid ""
+"Examples:\n"
+"  diskinfo                        show all disks\n"
+"  diskinfo --json                 machine-readable output\n"
+"  diskinfo --device /dev/nvme0n1 show a single disk"
+msgstr ""
+"示例:\n"
+"  diskinfo                        显示所有磁盘\n"
+"  diskinfo --json                 机器可读的输出\n"
+"  diskinfo --device /dev/nvme0n1 仅显示一块磁盘"
+
+#: src/diskinfo/cli.py:34
+msgid "do not use colors"
+msgstr "不使用颜色"
+
+#: src/diskinfo/cli.py:37
+msgid "output disks and partitions as JSON"
+msgstr "以 JSON 格式输出磁盘和分区"
+
+#: src/diskinfo/cli.py:40
+msgid "also show loop and other virtual devices"
+msgstr "同时显示 loop 及其他虚拟设备"
+
+#: src/diskinfo/cli.py:43
+msgid "show only the given disk, e.g. /dev/nvme0n1"
+msgstr "仅显示指定磁盘，例如 /dev/nvme0n1"
+
+#: src/diskinfo/cli.py:46
+msgid "read full SMART data; asks for the sudo password if required"
+msgstr "读取完整的 SMART 数据；如有需要会请求 sudo 密码"
+
+#: src/diskinfo/cli.py:50
+msgid "open the graphical user interface"
+msgstr "打开图形用户界面"
+
+#: src/diskinfo/cli.py:53
+msgid "open the basic tkinter interface (fallback)"
+msgstr "打开基本的 tkinter 界面（备用）"
+
+#: src/diskinfo/cli.py:130
+msgid ""
+"Error: 'sudo' was not found or could not be started; SMART data that "
+"requires root is unavailable."
+msgstr "错误：未找到 'sudo' 或无法启动；需要 root 权限的 SMART 数据不可用。"
+
+#: src/diskinfo/cli.py:137
+msgid ""
+"Hint: SMART data for some disks requires root privileges; run 'diskinfo --"
+"smart' to read it via sudo."
+msgstr ""
+"提示：部分磁盘的 SMART 数据需要 root 权限；运行 'diskinfo --smart' 可通过 "
+"sudo 读取。"
+
+#: src/diskinfo/cli.py:148
+#, python-brace-format
+msgid "Error: '{tool}' was not found. Please install the '{package}' package."
+msgstr "错误：未找到 '{tool}'。请安装 '{package}' 软件包。"
+
+#: src/diskinfo/cli.py:160
+msgid "Error: the graphical interface requires tkinter (package 'python3-tk')."
+msgstr "错误：图形界面需要 tkinter（软件包 'python3-tk'）。"
+
+#: src/diskinfo/cli.py:169
+msgid ""
+"Error: the graphical interface requires PySide6 or PyQt6 (Debian package: "
+"python3-pyqt6)."
+msgstr "错误：图形界面需要 PySide6 或 PyQt6（Debian 软件包：python3-pyqt6）。"
+
+#: src/diskinfo/cli.py:178
+#, python-brace-format
+msgid "Error: {exc}"
+msgstr "错误: {exc}"
+
+#: src/diskinfo/cli.py:184
+#, python-brace-format
+msgid "Error: disk '{device}' not found."
+msgstr "错误: 未找到磁盘 '{device}'。"
+
+#: src/diskinfo/cli.py:189
+#, python-brace-format
+msgid "Warning: {warning}"
+msgstr "警告: {warning}"
+
+#: src/diskinfo/collect.py:41
+#, python-brace-format
+msgid "{cmd} did not respond within {sec} s"
+msgstr "{cmd} 在 {sec} 秒内未响应"
+
+#: src/diskinfo/collect.py:48
+#, python-brace-format
+msgid "{cmd} failed (exit {code}): {detail}"
+msgstr "{cmd} 失败 (退出码 {code}): {detail}"
+
+#: src/diskinfo/collect.py:88
+#, python-brace-format
+msgid ""
+"lsblk returned no usable device list ({error}). Please update util-linux."
+msgstr "lsblk 未返回可用的设备列表 ({error})。请更新 util-linux。"
+
+#: src/diskinfo/collect.py:321
+#, python-brace-format
+msgid "Could not determine filesystem usage for '{mountpoint}'."
+msgstr "无法确定 '{mountpoint}' 的文件系统使用情况。"
+
+#: src/diskinfo/desktop/app.py:29
+msgid "diskinfo – internal error"
+msgstr "diskinfo – 内部错误"
+
+#: src/diskinfo/desktop/app.py:30
+msgid "An unexpected error occurred. diskinfo keeps running; details:"
+msgstr "发生意外错误。diskinfo 将继续运行；详细信息："
+
+#: src/diskinfo/desktop/details.py:33
+msgid "Not available"
+msgstr "不可用"
+
+#: src/diskinfo/desktop/details.py:90
+msgid "Health Status"
+msgstr "健康状态"
+
+#: src/diskinfo/desktop/details.py:108 src/diskinfo/render.py:106
+msgid "Temperature"
+msgstr "温度"
+
+#: src/diskinfo/desktop/details.py:128
+#, python-brace-format
+msgid "Life remaining: {pct} %"
+msgstr "剩余寿命：{pct} %"
+
+#: src/diskinfo/desktop/details.py:130
+#, python-brace-format
+msgid "Life remaining: {pct}"
+msgstr "剩余寿命：{pct}"
+
+#: src/diskinfo/desktop/details.py:141
+msgid "Technical Information"
+msgstr "技术信息"
+
+#: src/diskinfo/desktop/details.py:151
+msgid "Firmware"
+msgstr "固件"
+
+#: src/diskinfo/desktop/details.py:152 src/diskinfo/render.py:129
+msgid "Serial Number"
+msgstr "序列号"
+
+#: src/diskinfo/desktop/details.py:153
+msgid "WWN"
+msgstr "WWN"
+
+#: src/diskinfo/desktop/details.py:154
+msgid "Interface"
+msgstr "接口"
+
+#: src/diskinfo/desktop/details.py:155
+msgid "Transfer Mode"
+msgstr "传输模式"
+
+#: src/diskinfo/desktop/details.py:156
+msgid "Device Path"
+msgstr "设备路径"
+
+#: src/diskinfo/desktop/details.py:166
+msgid "Operating Information"
+msgstr "运行信息"
+
+#: src/diskinfo/desktop/details.py:176
+msgid "Total Host Reads"
+msgstr "主机读取总数"
+
+#: src/diskinfo/desktop/details.py:177 src/diskinfo/render.py:139
+msgid "Total Host Writes"
+msgstr "主机总写入量"
+
+#: src/diskinfo/desktop/details.py:178 src/diskinfo/render.py:154
+msgid "Rotation Rate"
+msgstr "转速"
+
+#: src/diskinfo/desktop/details.py:179
+msgid "Power On Count"
+msgstr "通电次数"
+
+#: src/diskinfo/desktop/details.py:180 src/diskinfo/render.py:117
+#: src/diskinfo/smart/nvme.py:487
+msgid "Power On Hours"
+msgstr "通电时间"
+
+#: src/diskinfo/desktop/details.py:238 src/diskinfo/gui.py:172
+msgid "Partitions"
+msgstr "分区"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "PARTITION"
+msgstr "分区"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "TOTAL"
+msgstr "总计"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "USED"
+msgstr "已用"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "FREE"
+msgstr "可用"
+
+#: src/diskinfo/desktop/details.py:246 src/diskinfo/render.py:29
+msgid "USAGE"
+msgstr "使用率"
+
+#: src/diskinfo/desktop/details.py:246 src/diskinfo/render.py:29
+msgid "LABEL"
+msgstr "标签"
+
+#: src/diskinfo/desktop/details.py:246 src/diskinfo/render.py:29
+msgid "MOUNTPOINT"
+msgstr "挂载点"
+
+#: src/diskinfo/desktop/details.py:275 src/diskinfo/render.py:74
+msgid "NOT MOUNTED"
+msgstr "未挂载"
+
+#: src/diskinfo/desktop/details.py:361 src/diskinfo/gui.py:276
+#: src/diskinfo/render.py:259
+#, python-brace-format
+msgid "Disk size: {size}"
+msgstr "磁盘大小: {size}"
+
+#: src/diskinfo/desktop/mainwindow.py:85
+msgid "&File"
+msgstr "&文件"
+
+#: src/diskinfo/desktop/mainwindow.py:86
+msgid "&Quit"
+msgstr "&退出"
+
+#: src/diskinfo/desktop/mainwindow.py:91
+msgid "&Settings..."
+msgstr "&设置..."
+
+#: src/diskinfo/desktop/mainwindow.py:95
+msgid "Export Diagnostic Report..."
+msgstr "导出诊断报告..."
+
+#: src/diskinfo/desktop/mainwindow.py:100
+msgid "&Edit"
+msgstr "&编辑"
+
+#: src/diskinfo/desktop/mainwindow.py:101
+msgid "Copy Device Information"
+msgstr "复制设备信息"
+
+#: src/diskinfo/desktop/mainwindow.py:105
+msgid "Copy SMART Values"
+msgstr "复制 SMART 值"
+
+#: src/diskinfo/desktop/mainwindow.py:110
+msgid "&Function"
+msgstr "&功能"
+
+#: src/diskinfo/desktop/mainwindow.py:112
+msgid "Refresh All Disks"
+msgstr "刷新所有磁盘"
+
+#: src/diskinfo/desktop/mainwindow.py:118
+msgid "Automatic Refresh"
+msgstr "自动刷新"
+
+#: src/diskinfo/desktop/mainwindow.py:123
+msgid "Refresh Interval"
+msgstr "刷新间隔"
+
+#: src/diskinfo/desktop/mainwindow.py:133
+#: src/diskinfo/desktop/mainwindow.py:543
+msgid "Manual"
+msgstr "手动"
+
+#: src/diskinfo/desktop/mainwindow.py:144
+msgid "&Theme"
+msgstr "&主题"
+
+#: src/diskinfo/desktop/mainwindow.py:146
+#: src/diskinfo/desktop/mainwindow.py:553
+msgid "Dark Theme"
+msgstr "深色主题"
+
+#: src/diskinfo/desktop/mainwindow.py:147
+#: src/diskinfo/desktop/mainwindow.py:554
+msgid "Light Theme"
+msgstr "浅色主题"
+
+#: src/diskinfo/desktop/mainwindow.py:157
+msgid "&Disk"
+msgstr "&磁盘"
+
+#: src/diskinfo/desktop/mainwindow.py:159
+msgid "Select Disk"
+msgstr "选择磁盘"
+
+#: src/diskinfo/desktop/mainwindow.py:161
+msgid "Refresh Disk List"
+msgstr "刷新磁盘列表"
+
+#: src/diskinfo/desktop/mainwindow.py:166 src/diskinfo/gui.py:150
+msgid "Read SMART Data with Root Privileges"
+msgstr "以 root 权限读取 SMART 数据"
+
+#: src/diskinfo/desktop/mainwindow.py:172
+#: src/diskinfo/desktop/mainwindow.py:173
+msgid "&Help"
+msgstr "&帮助"
+
+#: src/diskinfo/desktop/mainwindow.py:177
+msgid "&About"
+msgstr "&关于"
+
+#: src/diskinfo/desktop/mainwindow.py:182
+msgid "&Language"
+msgstr "&语言"
+
+#: src/diskinfo/desktop/mainwindow.py:223
+#: src/diskinfo/desktop/mainwindow.py:304
+msgid "Ready"
+msgstr "就绪"
+
+#: src/diskinfo/desktop/mainwindow.py:235
+msgid "Waiting for administrator authorization..."
+msgstr "正在等待管理员授权..."
+
+#: src/diskinfo/desktop/mainwindow.py:237 src/diskinfo/gui.py:119
+#: src/diskinfo/gui.py:235
+msgid "Loading..."
+msgstr "加载中..."
+
+#: src/diskinfo/desktop/mainwindow.py:404
+msgid "No disk selected."
+msgstr "未选择磁盘。"
+
+#: src/diskinfo/desktop/mainwindow.py:407
+msgid "Export Diagnostic Report"
+msgstr "导出诊断报告"
+
+#: src/diskinfo/desktop/mainwindow.py:416
+#, python-brace-format
+msgid "Report exported to {path}"
+msgstr "报告已导出到 {path}"
+
+#: src/diskinfo/desktop/mainwindow.py:419
+msgid "Export failed"
+msgstr "导出失败"
+
+#: src/diskinfo/desktop/mainwindow.py:449
+msgid "Information copied."
+msgstr "信息已复制。"
+
+#: src/diskinfo/desktop/mainwindow.py:454
+msgid "No SMART data available."
+msgstr "无可用 SMART 数据。"
+
+#: src/diskinfo/desktop/mainwindow.py:464
+msgid "SMART values copied."
+msgstr "SMART 值已复制。"
+
+#: src/diskinfo/desktop/mainwindow.py:487
+msgid "diskinfo Help"
+msgstr "diskinfo 帮助"
+
+#: src/diskinfo/desktop/mainwindow.py:488
+msgid ""
+"diskinfo shows physical disks, partitions and SMART health data.\n"
+"\n"
+"F5 refreshes all disks. The SMART table shows every attribute reported by "
+"the drive; double-click an attribute for an explanation.\n"
+"\n"
+"All SMART access is read-only."
+msgstr ""
+"diskinfo 显示物理磁盘、分区和 SMART 健康数据。\n"
+"\n"
+"F5 刷新所有磁盘。SMART 表显示驱动器报告的每个属性；双击属性可查看说明。\n"
+"\n"
+"所有 SMART 访问均为只读。"
+
+#: src/diskinfo/desktop/mainwindow.py:497
+msgid "About diskinfo"
+msgstr "关于 diskinfo"
+
+#: src/diskinfo/desktop/mainwindow.py:498
+#, python-brace-format
+msgid ""
+"diskinfo {version}\n"
+"\n"
+"Disk and partition overview with SMART health diagnosis.\n"
+"Licensed under GPL-3.0-or-later."
+msgstr ""
+"diskinfo {version}\n"
+"\n"
+"带 SMART 健康诊断的磁盘和分区概览。\n"
+"许可：GPL-3.0-or-later。"
+
+#: src/diskinfo/desktop/mainwindow.py:535
+msgid "Settings"
+msgstr "设置"
+
+#: src/diskinfo/desktop/mainwindow.py:550
+msgid "Refresh interval"
+msgstr "刷新间隔"
+
+#: src/diskinfo/desktop/mainwindow.py:557
+msgid "Theme"
+msgstr "主题"
+
+#: src/diskinfo/desktop/smartview.py:95
+msgid "ID"
+msgstr "ID"
+
+#: src/diskinfo/desktop/smartview.py:96
+msgid "Attribute"
+msgstr "属性"
+
+#: src/diskinfo/desktop/smartview.py:97
+msgid "Raw Value"
+msgstr "原始值"
+
+#: src/diskinfo/desktop/smartview.py:98 src/diskinfo/gui.py:157
+msgid "Value"
+msgstr "值"
+
+#: src/diskinfo/desktop/smartview.py:171
+msgid "No description available for this attribute."
+msgstr "此属性没有可用说明。"
+
+#: src/diskinfo/gui.py:40 src/diskinfo/gui.py:273 src/diskinfo/render.py:256
+msgid "Unknown drive"
+msgstr "未知驱动器"
+
+#: src/diskinfo/gui.py:103
+msgid "Disks"
+msgstr "磁盘"
+
+#: src/diskinfo/gui.py:112
+msgid "Refresh"
+msgstr "刷新"
+
+#: src/diskinfo/gui.py:139
+msgid "SMART"
+msgstr "SMART"
+
+#: src/diskinfo/gui.py:250 src/diskinfo/render.py:284
+msgid "No disks found."
+msgstr "未找到磁盘。"
+
+#: src/diskinfo/gui.py:275 src/diskinfo/render.py:258
+#, python-brace-format
+msgid "Device: {path}"
+msgstr "设备: {path}"
+
+#: src/diskinfo/gui.py:306
+msgid "SMART data requires root privileges to read all values."
+msgstr "读取所有值需要 root 权限。"
+
+#: src/diskinfo/gui.py:315 src/diskinfo/render.py:265
+msgid "No partitions found"
+msgstr "未找到分区"
+
+#: src/diskinfo/privhelper.py:172
+msgid ""
+"pkexec was not found (package 'pkexec'); SMART data that requires root is "
+"unavailable."
+msgstr "未找到 pkexec（软件包 'pkexec'）；需要 root 权限的 SMART 数据不可用。"
+
+#: src/diskinfo/privhelper.py:209 src/diskinfo/privhelper.py:234
+msgid ""
+"Root authorization was cancelled or denied; SMART data that requires root is "
+"unavailable."
+msgstr "root 授权已被取消或拒绝；需要 root 权限的 SMART 数据不可用。"
+
+#: src/diskinfo/privhelper.py:212
+#, python-brace-format
+msgid "The privileged SMART helper stopped unexpectedly: {detail}"
+msgstr "特权 SMART 辅助程序意外停止：{detail}"
+
+#: src/diskinfo/render.py:105 src/diskinfo/smart/nvme.py:423
+msgid "Critical Warning"
+msgstr "严重警告"
+
+#: src/diskinfo/render.py:107 src/diskinfo/smart/nvme.py:440
+msgid "Available Spare"
+msgstr "可用备用量"
+
+#: src/diskinfo/render.py:108 src/diskinfo/smart/nvme.py:443
+msgid "Available Spare Threshold"
+msgstr "备用量阈值"
+
+#: src/diskinfo/render.py:109 src/diskinfo/smart/nvme.py:449
+msgid "Percentage Used"
+msgstr "已使用百分比"
+
+#: src/diskinfo/render.py:110
+msgid "Life Remaining"
+msgstr "剩余寿命"
+
+#: src/diskinfo/render.py:111 src/diskinfo/smart/nvme.py:454
+msgid "Data Units Read"
+msgstr "数据读取单位"
+
+#: src/diskinfo/render.py:112 src/diskinfo/smart/nvme.py:461
+msgid "Data Units Written"
+msgstr "数据写入单位"
+
+#: src/diskinfo/render.py:113 src/diskinfo/smart/nvme.py:469
+msgid "Host Read Commands"
+msgstr "主机读取命令"
+
+#: src/diskinfo/render.py:114 src/diskinfo/smart/nvme.py:471
+msgid "Host Write Commands"
+msgstr "主机写入命令"
+
+#: src/diskinfo/render.py:115 src/diskinfo/smart/nvme.py:473
+msgid "Controller Busy Time"
+msgstr "控制器忙碌时间"
+
+#: src/diskinfo/render.py:116 src/diskinfo/smart/nvme.py:474
+msgid "Power Cycles"
+msgstr "电源循环"
+
+#: src/diskinfo/render.py:118 src/diskinfo/smart/nvme.py:476
+msgid "Unsafe Shutdowns"
+msgstr "不安全关机"
+
+#: src/diskinfo/render.py:119 src/diskinfo/smart/nvme.py:492
+msgid "Media and Data Integrity Errors"
+msgstr "介质与数据完整性错误"
+
+#: src/diskinfo/render.py:120
+msgid "Error Log Entries"
+msgstr "错误日志条目"
+
+#: src/diskinfo/render.py:121
+msgid "Warning Temperature Time"
+msgstr "温度警告时间"
+
+#: src/diskinfo/render.py:122
+msgid "Critical Temperature Time"
+msgstr "温度临界时间"
+
+#: src/diskinfo/render.py:124 src/diskinfo/smart/nvme.py:523
+msgid "Thermal Management Temperature 1 Transition Count"
+msgstr "热管理 1 转换次数"
+
+#: src/diskinfo/render.py:126 src/diskinfo/smart/nvme.py:525
+msgid "Thermal Management Temperature 2 Transition Count"
+msgstr "热管理 2 转换次数"
+
+#: src/diskinfo/render.py:127 src/diskinfo/smart/nvme.py:527
+msgid "Thermal Management Time 1"
+msgstr "热管理时间 1"
+
+#: src/diskinfo/render.py:128 src/diskinfo/smart/nvme.py:529
+msgid "Thermal Management Time 2"
+msgstr "热管理时间 2"
+
+#: src/diskinfo/render.py:130
+msgid "Firmware Revision"
+msgstr "固件版本"
+
+#: src/diskinfo/render.py:131
+msgid "Namespace EUI-64"
+msgstr "命名空间 EUI-64"
+
+#: src/diskinfo/render.py:132
+msgid "Namespace NGUID"
+msgstr "命名空间 NGUID"
+
+#: src/diskinfo/render.py:133
+msgid "SMART Overall Health"
+msgstr "SMART 整体健康状况"
+
+#: src/diskinfo/render.py:134
+msgid "Reallocated Sector Count"
+msgstr "重映射扇区计数"
+
+#: src/diskinfo/render.py:135
+msgid "Current Pending Sector Count"
+msgstr "当前待处理扇区计数"
+
+#: src/diskinfo/render.py:136
+msgid "Offline Uncorrectable"
+msgstr "离线不可纠正"
+
+#: src/diskinfo/render.py:137
+msgid "Power Cycle Count"
+msgstr "电源循环计数"
+
+#: src/diskinfo/render.py:138
+msgid "SSD Wear Level"
+msgstr "SSD 磨损等级"
+
+#: src/diskinfo/render.py:140
+msgid "Host Reads"
+msgstr "主机读取量"
+
+#: src/diskinfo/render.py:141
+msgid "Start/Stop Count"
+msgstr "启停计数"
+
+#: src/diskinfo/render.py:142
+msgid "Spin Retry Count"
+msgstr "旋转重试计数"
+
+#: src/diskinfo/render.py:143
+msgid "Calibration Retry Count"
+msgstr "校准重试计数"
+
+#: src/diskinfo/render.py:144
+msgid "Command Timeout Count"
+msgstr "命令超时计数"
+
+#: src/diskinfo/render.py:145
+msgid "Power-Off Retract Count"
+msgstr "断电驻留计数"
+
+#: src/diskinfo/render.py:146
+msgid "Load/Unload Cycle Count"
+msgstr "加载/卸载循环计数"
+
+#: src/diskinfo/render.py:147
+msgid "Reallocation Event Count"
+msgstr "重映射事件计数"
+
+#: src/diskinfo/render.py:148
+msgid "Interface CRC Error Count"
+msgstr "接口 CRC 错误计数"
+
+#: src/diskinfo/render.py:149
+msgid "Total Uncorrected Errors"
+msgstr "未纠正错误总数"
+
+#: src/diskinfo/render.py:150
+msgid "Airflow Temperature"
+msgstr "气流温度"
+
+#: src/diskinfo/render.py:151
+msgid "ATA Version"
+msgstr "ATA 版本"
+
+#: src/diskinfo/render.py:152
+msgid "SATA Speed"
+msgstr "SATA 速度"
+
+#: src/diskinfo/render.py:153
+msgid "Logical Sector Size"
+msgstr "逻辑扇区大小"
+
+#: src/diskinfo/render.py:155
+msgid "Form Factor"
+msgstr "外形规格"
+
+#: src/diskinfo/render.py:156
+msgid "48-bit LBA"
+msgstr "48 位 LBA"
+
+#: src/diskinfo/render.py:157
+msgid "NCQ"
+msgstr "NCQ"
+
+#: src/diskinfo/render.py:158
+msgid "TRIM"
+msgstr "TRIM"
+
+#: src/diskinfo/render.py:159
+msgid "NV Cache"
+msgstr "NV 缓存"
+
+#: src/diskinfo/render.py:160
+msgid "Device Sleep"
+msgstr "设备休眠"
+
+#: src/diskinfo/render.py:161
+msgid "ATA Streaming"
+msgstr "ATA 流"
+
+#: src/diskinfo/render.py:162
+msgid "General Purpose Logging"
+msgstr "通用日志记录"
+
+#: src/diskinfo/render.py:163
+msgid "AAM"
+msgstr "AAM"
+
+#: src/diskinfo/render.py:164
+msgid "APM"
+msgstr "APM"
+
+#: src/diskinfo/render.py:171 src/diskinfo/smart/nvme.py:518
+#, python-brace-format
+msgid "Temperature Sensor {n}"
+msgstr "温度传感器 {n}"
+
+#: src/diskinfo/render.py:180 src/diskinfo/smart/ata.py:939
+#, python-brace-format
+msgid "Attribute 0x{id:02X}"
+msgstr "属性 0x{id:02X}"
+
+#: src/diskinfo/render.py:186
+msgid "OK"
+msgstr "正常"
+
+#: src/diskinfo/render.py:187
+msgid "WARNING"
+msgstr "警告"
+
+#: src/diskinfo/render.py:188
+msgid "CRITICAL"
+msgstr "严重"
+
+#: src/diskinfo/render.py:189
+msgid "NOT AVAILABLE"
+msgstr "不可用"
+
+#: src/diskinfo/render.py:274
+msgid "DISKINFO - Disk overview"
+msgstr "DISKINFO - 磁盘概览"
+
+#: src/diskinfo/smart/ata.py:113 src/diskinfo/smart/nvme.py:169
+#, python-brace-format
+msgid "cannot open {path}: {err}"
+msgstr "无法打开 {path}：{err}"
+
+#: src/diskinfo/smart/ata.py:130 src/diskinfo/smart/ata.py:159
+#, python-brace-format
+msgid "ATA SMART command 0x{feat:02x} failed: {err}"
+msgstr "ATA SMART 命令 0x{feat:02x} 失败：{err}"
+
+#: src/diskinfo/smart/ata.py:135
+#, python-brace-format
+msgid "ATA SMART command 0x{feat:02x} reported an error status"
+msgstr "ATA SMART 命令 0x{feat:02x} 报告了错误状态"
+
+#: src/diskinfo/smart/ata.py:213
+#, python-brace-format
+msgid "ATA IDENTIFY DEVICE failed: {err}"
+msgstr "ATA IDENTIFY DEVICE 失败：{err}"
+
+#: src/diskinfo/smart/ata.py:217
+msgid "ATA IDENTIFY DEVICE reported an error status"
+msgstr "ATA IDENTIFY DEVICE 报告了错误状态"
+
+#: src/diskinfo/smart/ata.py:658
+#, python-brace-format
+msgid "{temp} °C (min/max {low}/{high} °C)"
+msgstr "{temp} °C（最低/最高 {low}/{high} °C）"
+
+#: src/diskinfo/smart/ata.py:676
+msgid "supported"
+msgstr "支持"
+
+#: src/diskinfo/smart/ata.py:680
+msgid "enabled"
+msgstr "已启用"
+
+#: src/diskinfo/smart/ata.py:680
+msgid "disabled"
+msgstr "已禁用"
+
+#: src/diskinfo/smart/ata.py:782
+msgid "vendor-specific attribute"
+msgstr "厂商特定属性"
+
+#: src/diskinfo/smart/ata.py:797 src/diskinfo/smart/ata.py:808
+msgid "interpreted as LBA count"
+msgstr "按 LBA 计数解释"
+
+#: src/diskinfo/smart/explain.py:15
+msgid ""
+"Number of read errors corrected by ECC. High raw values are common on many "
+"drives; the normalized value is the meaningful one."
+msgstr ""
+"ECC 修正的读取错误数量。许多驱动器的原始值较高很常见；有意义的是规范化值。"
+
+#: src/diskinfo/smart/explain.py:18
+msgid "Overall throughput performance of the drive."
+msgstr "驱动器的总体吞吐性能。"
+
+#: src/diskinfo/smart/explain.py:19
+msgid "Time the spindle needs to reach operating speed (rotating drives only)."
+msgstr "主轴达到工作速度所需的时间（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:21
+msgid "Number of start/stop cycles of the spindle (rotating drives only)."
+msgstr "主轴启动/停止循环次数（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:23
+msgid ""
+"Sectors that had to be remapped to the spare area after read errors. Growing "
+"values indicate surface defects; on SSDs this is usually a placeholder."
+msgstr ""
+"读取错误后被重新分配到备用区域的扇区。数值增长表明表面缺陷；在 SSD 上通常为占"
+"位符。"
+
+#: src/diskinfo/smart/explain.py:26
+msgid "Number of retries needed to spin up (rotating drives only)."
+msgstr "启动所需的重试次数（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:28
+msgid "Seek positioning errors of the head actuator (rotating drives only)."
+msgstr "磁头执行器的寻道定位错误（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:30
+msgid "Average seek time performance (rotating drives only)."
+msgstr "平均寻道时间性能（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:32
+msgid "Total time the drive has been powered on, in hours."
+msgstr "驱动器通电总时间（小时）。"
+
+#: src/diskinfo/smart/explain.py:33
+msgid "Number of spin retries (rotating drives only)."
+msgstr "旋转重试次数（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:35
+msgid "Number of head calibration retries (rotating drives only)."
+msgstr "磁头校准重试次数（仅限旋转驱动器）。"
+
+#: src/diskinfo/smart/explain.py:37
+msgid "Number of power-on cycles of the drive."
+msgstr "驱动器通电循环次数。"
+
+#: src/diskinfo/smart/explain.py:38 src/diskinfo/smart/explain.py:50
+msgid "Number of head park events at power-off."
+msgstr "关机时磁头停放事件数。"
+
+#: src/diskinfo/smart/explain.py:39 src/diskinfo/smart/explain.py:51
+msgid "Number of head load/unload cycles."
+msgstr "磁头装载/卸载循环次数。"
+
+#: src/diskinfo/smart/explain.py:40
+msgid "Temperature reported by the drive firmware."
+msgstr "驱动器固件报告的温度。"
+
+#: src/diskinfo/smart/explain.py:41
+msgid ""
+"Errors reported by the drive that could not be corrected by ECC. On Mtron "
+"drives this attribute instead carries the wear-level indicator."
+msgstr ""
+"驱动器报告的 ECC 无法修正的错误。在 Mtron 驱动器上，此属性改为承载磨损等级指"
+"示。"
+
+#: src/diskinfo/smart/explain.py:44
+msgid "Commands aborted because they timed out."
+msgstr "因超时而中止的命令。"
+
+#: src/diskinfo/smart/explain.py:45
+msgid "Emergency head parking events triggered by shock sensors."
+msgstr "由冲击传感器触发的紧急磁头停放事件。"
+
+#: src/diskinfo/smart/explain.py:47
+msgid "Airflow or drive temperature reported by the firmware."
+msgstr "固件报告的气流或驱动器温度。"
+
+#: src/diskinfo/smart/explain.py:49
+msgid "Shock sensor events of the free-fall protection."
+msgstr "跌落保护的冲击传感器事件。"
+
+#: src/diskinfo/smart/explain.py:52
+msgid "Composite temperature of the drive."
+msgstr "驱动器的综合温度。"
+
+#: src/diskinfo/smart/explain.py:53
+msgid "Errors corrected by the hardware ECC engine."
+msgstr "硬件 ECC 引擎修正的错误。"
+
+#: src/diskinfo/smart/explain.py:54
+msgid "Number of reallocation events (groups of sectors remapped at once)."
+msgstr "重分配事件数（一次重新分配的一组扇区）。"
+
+#: src/diskinfo/smart/explain.py:56
+msgid ""
+"Sectors that could not be read and are waiting to be reallocated on the next "
+"access. On SSDs this is usually a placeholder value."
+msgstr "无法读取、等待下次访问时重新分配的扇区。在 SSD 上通常为占位符值。"
+
+#: src/diskinfo/smart/explain.py:59
+msgid ""
+"Sectors that could not be recovered by the offline scan. On SSDs this is "
+"usually a placeholder value."
+msgstr "脱机扫描无法恢复的扇区。在 SSD 上通常为占位符值。"
+
+#: src/diskinfo/smart/explain.py:62
+msgid ""
+"Communication errors detected on the SATA interface (cable or connector "
+"issues)."
+msgstr "SATA 接口上检测到的通信错误（线缆或连接器问题）。"
+
+#: src/diskinfo/smart/explain.py:64
+msgid "Read errors that could be recovered by retries."
+msgstr "可通过重试恢复的读取错误。"
+
+#: src/diskinfo/smart/explain.py:65
+msgid "Time the heads spent flying over the media (Seagate drives)."
+msgstr "磁头在介质上方飞行的时间（希捷驱动器）。"
+
+#: src/diskinfo/smart/explain.py:67
+msgid "Total amount of data written by the host."
+msgstr "主机写入的数据总量。"
+
+#: src/diskinfo/smart/explain.py:68
+msgid "Total amount of data read by the host."
+msgstr "主机读取的数据总量。"
+
+#: src/diskinfo/smart/explain.py:69
+msgid "Total number of logical blocks written."
+msgstr "写入的逻辑块总数。"
+
+#: src/diskinfo/smart/explain.py:70
+msgid ""
+"Remaining reserve NAND blocks available for wear leveling and bad-block "
+"replacement."
+msgstr "剩余的备用 NAND 块，用于磨损均衡和坏块替换。"
+
+#: src/diskinfo/smart/explain.py:72
+msgid "Number of NAND program failures."
+msgstr "NAND 编程失败次数。"
+
+#: src/diskinfo/smart/explain.py:73
+msgid "Total number of errors that could not be corrected."
+msgstr "无法修正的错误总数。"
+
+#: src/diskinfo/smart/explain.py:74
+msgid "Number of times the SATA link negotiated a lower transfer speed."
+msgstr "SATA 链路协商出较低传输速率的次数。"
+
+#: src/diskinfo/smart/explain.py:76
+msgid ""
+"Airflow or head flying hours depending on the vendor (e.g. Seagate reports "
+"head flying hours)."
+msgstr "根据厂商而定的气流或磁头飞行小时数（例如希捷报告磁头飞行小时数）。"
+
+#: src/diskinfo/smart/explain.py:78
+msgid ""
+"Vendor-specific wear/life attribute (Western Digital/SanDisk): remaining "
+"life is derived from the raw value."
+msgstr ""
+"厂商特定的磨损/寿命属性（Western Digital/SanDisk）：剩余寿命从原始值推导。"
+
+#: src/diskinfo/smart/explain.py:81 src/diskinfo/smart/explain.py:85
+msgid ""
+"Vendor-specific wear/life attribute; the normalized value usually represents "
+"the remaining life percentage."
+msgstr "厂商特定的磨损/寿命属性；规范化值通常表示剩余寿命百分比。"
+
+#: src/diskinfo/smart/explain.py:84
+msgid "Vendor-specific wear/life attribute (Plextor)."
+msgstr "厂商特定的磨损/寿命属性（Plextor）。"
+
+#: src/diskinfo/smart/explain.py:88
+msgid "Vendor-specific wear/life attribute (Kioxia/Toshiba)."
+msgstr "厂商特定的磨损/寿命属性（Kioxia/Toshiba）。"
+
+#: src/diskinfo/smart/explain.py:90
+msgid ""
+"Vendor-specific wear/life attribute; the normalized value usually represents "
+"the remaining life percentage (e.g. Samsung)."
+msgstr ""
+"厂商特定的磨损/寿命属性；规范化值通常表示剩余寿命百分比（例如 Samsung）。"
+
+#: src/diskinfo/smart/explain.py:93
+msgid "Vendor-specific wear/life attribute (Samsung)."
+msgstr "厂商特定的磨损/寿命属性（Samsung）。"
+
+#: src/diskinfo/smart/explain.py:94
+msgid "Vendor-specific wear/life attribute (Micron/Crucial)."
+msgstr "厂商特定的磨损/寿命属性（Micron/Crucial）。"
+
+#: src/diskinfo/smart/explain.py:99
+msgid ""
+"Vendor-specific SMART attribute; the raw value is shown without "
+"interpretation."
+msgstr "厂商特定的 SMART 属性；原始值不经解释直接显示。"
+
+#: src/diskinfo/smart/explain.py:107
+msgid ""
+"Bitfield of critical warnings reported by the controller; any non-zero bit "
+"means the drive reports a problem."
+msgstr "控制器报告的关键警告位域；任何非零位表示驱动器报告了问题。"
+
+#: src/diskinfo/smart/explain.py:111
+msgid "Composite temperature measured by the controller, in degrees Celsius."
+msgstr "控制器测量的综合温度（摄氏度）。"
+
+#: src/diskinfo/smart/explain.py:113
+msgid "Percentage of spare capacity remaining for the NAND, in percent."
+msgstr "NAND 剩余备用容量的百分比。"
+
+#: src/diskinfo/smart/explain.py:115
+msgid "Threshold below which the controller raises a critical warning."
+msgstr "控制器发出关键警告的阈值。"
+
+#: src/diskinfo/smart/explain.py:118
+msgid "Percentage of the rated endurance already consumed, in percent."
+msgstr "已消耗的额定耐久度百分比。"
+
+#: src/diskinfo/smart/explain.py:120
+msgid "Remaining life derived as 100 minus Percentage Used."
+msgstr "剩余寿命 = 100 减去 Percentage Used。"
+
+#: src/diskinfo/smart/explain.py:122
+msgid "Total data read by the host, in units of 512,000 bytes."
+msgstr "主机读取的数据总量（单位：512,000 字节）。"
+
+#: src/diskinfo/smart/explain.py:124
+msgid "Total data written by the host, in units of 512,000 bytes."
+msgstr "主机写入的数据总量（单位：512,000 字节）。"
+
+#: src/diskinfo/smart/explain.py:126
+msgid "Total number of read commands issued by the host."
+msgstr "主机发出的读取命令总数。"
+
+#: src/diskinfo/smart/explain.py:128
+msgid "Total number of write commands issued by the host."
+msgstr "主机发出的写入命令总数。"
+
+#: src/diskinfo/smart/explain.py:130
+msgid "Total time the controller was busy processing commands, in minutes."
+msgstr "控制器处理命令的总时间（分钟）。"
+
+#: src/diskinfo/smart/explain.py:133
+msgid "Number of power cycles of the controller."
+msgstr "控制器通电循环次数。"
+
+#: src/diskinfo/smart/explain.py:135
+msgid "Total time the controller has been powered on, in hours."
+msgstr "控制器通电总时间（小时）。"
+
+#: src/diskinfo/smart/explain.py:137
+msgid "Number of shutdowns without a proper flush/notify command."
+msgstr "未执行正常 flush/notify 命令的关机次数。"
+
+#: src/diskinfo/smart/explain.py:139
+msgid "Number of media and data integrity errors reported by the controller."
+msgstr "控制器报告的介质和数据完整性错误数。"
+
+#: src/diskinfo/smart/explain.py:141
+msgid "Number of entries in the controller error log."
+msgstr "控制器错误日志中的条目数。"
+
+#: src/diskinfo/smart/explain.py:143
+msgid ""
+"Total time the composite temperature stayed above the warning threshold, in "
+"minutes."
+msgstr "综合温度高于警告阈值的总时间（分钟）。"
+
+#: src/diskinfo/smart/explain.py:147
+msgid ""
+"Total time the composite temperature stayed above the critical threshold, in "
+"minutes."
+msgstr "综合温度高于关键阈值的总时间（分钟）。"
+
+#: src/diskinfo/smart/explain.py:151
+msgid ""
+"Number of times the controller entered thermal management state 1 (light "
+"throttling)."
+msgstr "控制器进入热管理状态 1（轻度降频）的次数。"
+
+#: src/diskinfo/smart/explain.py:154
+msgid ""
+"Number of times the controller entered thermal management state 2 (heavy "
+"throttling)."
+msgstr "控制器进入热管理状态 2（重度降频）的次数。"
+
+#: src/diskinfo/smart/explain.py:157
+msgid "Time spent in thermal management state 1, in seconds."
+msgstr "处于热管理状态 1 的时间（秒）。"
+
+#: src/diskinfo/smart/explain.py:159
+msgid "Time spent in thermal management state 2, in seconds."
+msgstr "处于热管理状态 2 的时间（秒）。"
+
+#: src/diskinfo/smart/explain.py:163
+msgid ""
+"Additional temperature sensor value reported by the controller, in degrees "
+"Celsius."
+msgstr "控制器报告的附加温度传感器值（摄氏度）。"
+
+#: src/diskinfo/smart/explain.py:167
+msgid ""
+"NVMe SMART/Health log field; the value is read directly from the controller."
+msgstr "NVMe SMART/Health 日志字段；值直接从控制器读取。"
+
+#: src/diskinfo/smart/__init__.py:58
+#, python-brace-format
+msgid "SMART query failed unexpectedly: {err}"
+msgstr "SMART 查询意外失败：{err}"
+
+#: src/diskinfo/smart/nvme.py:179
+#, python-brace-format
+msgid "NVMe admin command 0x{op:02x} failed: {err}"
+msgstr "NVMe 管理命令 0x{op:02x} 失败：{err}"
+
+#: src/diskinfo/smart/nvme.py:241
+msgid "available spare below threshold"
+msgstr "可用备用量低于阈值"
+
+#: src/diskinfo/smart/nvme.py:242
+msgid "temperature above threshold"
+msgstr "温度高于阈值"
+
+#: src/diskinfo/smart/nvme.py:243
+msgid "reliability degraded"
+msgstr "可靠性下降"
+
+#: src/diskinfo/smart/nvme.py:244
+msgid "media read-only"
+msgstr "介质只读"
+
+#: src/diskinfo/smart/nvme.py:245
+msgid "volatile memory backup failed"
+msgstr "易失性内存备份失败"
+
+#: src/diskinfo/smart/nvme.py:246
+msgid "persistent memory read-only"
+msgstr "持久内存只读"
+
+#: src/diskinfo/smart/nvme.py:247
+msgid "indeterminate controller personality"
+msgstr "控制器特性不确定"
+
+#: src/diskinfo/smart/nvme.py:311
+msgid "specified endurance exceeded"
+msgstr "超过规定的耐久度"
+
+#: src/diskinfo/smart/nvme.py:431
+msgid "Composite Temperature"
+msgstr "综合温度"
+
+#: src/diskinfo/smart/nvme.py:497
+msgid "Error Information Log Entries"
+msgstr "错误信息日志条目"
+
+#: src/diskinfo/smart/nvme.py:504
+msgid "Warning Composite Temperature Time"
+msgstr "警告综合温度时间"
+
+#: src/diskinfo/smart/nvme.py:506
+msgid "Critical Composite Temperature Time"
+msgstr "关键综合温度时间"
+
+#: src/diskinfo/smart/nvme.py:553
+#, python-brace-format
+msgid "'{path}' is not an NVMe namespace device."
+msgstr "'{path}' 不是 NVMe 命名空间设备。"
+
+#: src/diskinfo/smart/nvme.py:563
+#, python-brace-format
+msgid "SMART log page read failed: {err}"
+msgstr "SMART 日志页读取失败：{err}"
+
+#: src/diskinfo/smart/nvme.py:571
+msgid "empty identify data"
+msgstr "Identify 数据为空"
+
+#: src/diskinfo/smart/nvme.py:575
+#, python-brace-format
+msgid "Controller identify data unavailable: {err}"
+msgstr "控制器 Identify 数据不可用: {err}"

@@ -1,0 +1,13 @@
+Package: diskinfo
+Version: 1.0.18
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3, util-linux, coreutils
+Recommends: python3-pyqt6, pkexec | policykit-1
+Suggests: python3-tk
+Maintainer: Diskinfo Project <diskinfo@localhost>
+Description: Disk and partition overview with SMART health diagnosis
+ Displays physical disks, partitions, filesystem usage and SMART
+ health data in a readable terminal table, with an optional Qt
+ desktop interface (diskinfo --gui / diskinfo-gui).

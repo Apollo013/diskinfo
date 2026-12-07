@@ -1,0 +1,177 @@
+.TH DISKINFO 1 "2026-12-07" "diskinfo 1.0.18" "User Commands"
+.SH NAME
+diskinfo \- Übersicht physischer Festplatten und Partitionen
+.SH SYNOPSIS
+.B diskinfo
+[\fB\-\-no\-color\fR] [\fB\-\-json\fR] [\fB\-\-all\fR]
+[\fB\-\-device\fR \fIGERÄT\fR] [\fB\-\-smart\fR]
+[\fB\-\-gui\fR | \fB\-\-gui\-tk\fR]
+.SH DESCRIPTION
+.B diskinfo
+erkennt physische Datenträger (SATA, NVMe, USB) automatisch und listet
+unter jedem Datenträger seine Partitionen auf. Für jede Partition
+werden Gerätename, Gesamtgröße, belegter und freier Speicher,
+prozentuale Belegung, Dateisystem-Label und Mountpoints angezeigt.
+Die Belegung wird über
+.BR df (1)
+ermittelt und steht nur für eingehängte Dateisysteme zur Verfügung;
+nicht eingehängte Partitionen erhalten den Eintrag
+.BR NICHT EINGEHÄNGT
+und Striche anstelle der Belegungswerte.
+.PP
+Mountpoints von md-RAID-, LVM- und LUKS-Ebenen werden bei der
+darunterliegenden physischen Partition angezeigt; diese Ebenen
+erscheinen nicht als eigene Partitionen. Bei mehreren eingehängten
+Volumes auf einer Partition beziehen sich die Belegungswerte auf den
+ersten Mountpoint.
+.PP
+Mit
+.B \-\-gui
+oder dem eigenständigen Kommando
+.BR diskinfo\-gui
+wird statt der Textausgabe eine Qt6-basierte Desktop-Anwendung
+(Python-Bindung PySide6 oder PyQt6) geöffnet. Sie zeigt
+Datenträger-Kacheln mit Statusfarbe und Temperatur, eine
+dreispaltige Detailansicht (Gesundheit, Technik, Betrieb) und eine
+sortierbare SMART-Attribut-Tabelle mit Rohwerten und
+Doppelklick-Erklärungen. Automatische Aktualisierung, Themes und
+Sprachauswahl sind über die Menüleiste konfigurierbar; Fenstergröße
+und Datenauswahl werden gespeichert.
+.B \-\-gui\-tk
+öffnet eine schlanke tkinter-Alternative ohne Qt-Abhängigkeit.
+.PP
+Unter jedem Datenträger wird außerdem der SMART-Status angezeigt,
+soweit er lesbar ist: bei NVMe-Laufwerken oft auch ohne Root-Rechte,
+bei SATA/ATA i. d. R. nur mit Root-Rechten. Die Abfrage erfolgt über
+eine eigene SMART-Engine, die direkt per ioctl mit den
+Kernel-Geräteschnittstellen spricht
+.RB ( NVME_IOCTL_ADMIN_CMD ,
+.BR HDIO_DRIVE_CMD ,
+.BR HDIO_DRIVE_TASK ).
+Es werden ausschließlich lesende SMART-Kommandos aus einer
+technisch durchgesetzten Positivliste gesendet; es finden keine
+Schreibzugriffe auf die Datenträger statt.
+.PP
+Die Gerätehierarchie stammt aus
+.BR lsblk (8)
+mit JSON-Ausgabe. Weder das Einhängen noch das Ändern von
+Datenträgern wird durchgeführt, und es sind keine Root-Rechte
+erforderlich.
+.SH OPTIONS
+.TP
+.B \-\-no\-color
+Farbcodes deaktivieren. Farben werden ohnehin nur auf einem
+interaktiven Terminal ausgegeben.
+.TP
+.B \-\-json
+Vollständige Datenträger- und Partitionsdaten als JSON auf der
+Standardausgabe ausgeben.
+.TP
+.B \-\-all
+Zusätzlich Loop-Geräte, optische Laufwerke und sonstige virtuell
+bzw. typischerweise ausgeblendete Gerätetypen anzeigen.
+.TP
+.B \-\-device \fIGERÄT\fR
+Nur den angegebenen Datenträger anzeigen, zum Beispiel
+.BR /dev/nvme0n1 .
+Der Kurzname ohne
+.B /dev/
+funktioniert ebenfalls.
+.TP
+.B \-\-smart
+Vollständige SMART-Daten anfordern. Wenn SMART-Abfragen an
+Berechtigungen scheitern (i. d. R. SATA/ATA ohne Root-Rechte),
+startet sich das Programm über
+.BR sudo (8)
+neu; sudo fragt dabei selbst nach dem Root-Passwort.
+Schlägt die Authentifizierung fehl oder wird abgebrochen, wird
+die normale Ausgabe mit den verfügbaren SMART-Daten fortgesetzt.
+Ohne
+.B \-\-smart
+bleibt die Ausgabe auf SMART-Daten beschränkt, die ohne Root
+lesbar sind, und ein Hinweis auf die Option wird ausgegeben.
+.TP
+.B \-\-gui
+Grafische Desktop-Oberfläche öffnen (Qt6). Bevorzugt wird die
+Python-Bindung
+.BR PySide6 ,
+als Fallback
+.BR PyQt6
+verwendet; auf Debian-Systemen stellt das Paket
+.B python3\-pyqt6
+die Abhängigkeit bereit. Ohne Qt-Bindung erscheint eine
+Fehlermeldung und die Kommandozeilenversion bleibt nutzbar.
+Für SMART-Daten startet die GUI beim Start über
+.BR pkexec (1)
+einmalig den nur lesenden Helfer
+.IR /usr/libexec/diskinfo/diskinfo\-smart\-helper
+(polkit-Aktion
+.BR org.diskinfo.smart\-helper );
+die Oberfläche selbst läuft weiter als normaler Benutzer.
+.TP
+.B \-\-gui\-tk
+Schlanke tkinter-Oberfläche öffnen (Fallback). Benötigt das Paket
+.BR python3\-tk .
+.TP
+.B \-\-help
+Kurzhilfe anzeigen und beenden.
+.TP
+.B \-\-version
+Versionsnummer anzeigen und beenden.
+.SH EXIT STATUS
+.TP
+.B 0
+Erfolgreiche Ausgabe.
+.TP
+.B 1
+Grundsätzlicher Fehler, zum Beispiel fehlende Werkzeuge
+.RB ( lsblk ,
+.BR df )
+oder ein ungültiges
+.BR \-\-device .
+.TP
+.B 2
+Aufrufsyntaxfehler (Argumente von
+.BR argparse ).
+.SH ENVIRONMENT
+Die Sprache der Ausgabe wird über die üblichen Locale-Variablen
+.BR LANG ,
+.BR LC_MESSAGES
+und
+.B LANGUAGE
+bestimmt (gettext); ohne passende Übersetzung erscheint die
+englische Originalfassung. Eigene Umgebungsvariablen hat
+.B diskinfo
+nicht. Die Erkennung der
+Speicherbelegung hängt vom Ausgabeformat von
+.BR df (1)
+und
+.BR lsblk (8)
+ab; beide Werkzeuge müssen in der jeweils aktuellen Version
+vorhanden sein (util-linux ≥ 2.33 empfohlen).
+.SH EXAMPLES
+Übersicht aller Datenträger:
+.PP
+.nf
+.B diskinfo
+.fi
+.PP
+Nur ein Datenträger, maschinenlesbar:
+.PP
+.nf
+.B diskinfo \-\-device /dev/nvme0n1 \-\-json
+.fi
+.PP
+Alles inklusive Loop- und ROM-Geräten, ohne Farben:
+.PP
+.nf
+.B diskinfo \-\-all \-\-no\-color
+.fi
+.SH SEE ALSO
+.BR diskinfo\-gui (1),
+.BR lsblk (8),
+.BR df (1),
+.BR findmnt (8)
+.SH AUTHOR
+Diskinfo Project – ein freies CLI-Werkzeug zum Überprüfen
+physischer Datenträger unter Debian und Linux Mint.

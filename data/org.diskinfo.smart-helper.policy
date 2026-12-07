@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!--
+  Erlaubt der diskinfo-Oberfläche, den nur lesenden SMART-Helfer mit
+  Root-Rechten zu starten. Der Helfer führt ausschließlich lesende
+  SMART-/Identify-Abfragen aus (siehe diskinfo/smart/commands.py).
+-->
+<policyconfig>
+  <vendor>diskinfo</vendor>
+  <action id="org.diskinfo.smart-helper">
+    <description>Read SMART health data of disks</description>
+    <description xml:lang="de">SMART-Gesundheitsdaten der Datenträger lesen</description>
+    <message>Authentication is required to read the SMART health data of your disks (read-only access).</message>
+    <message xml:lang="de">Zum Lesen der SMART-Gesundheitsdaten Ihrer Datenträger ist eine Authentifizierung erforderlich (nur lesender Zugriff).</message>
+    <icon_name>diskinfo</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/diskinfo/diskinfo-smart-helper</annotate>
+  </action>
+</policyconfig>

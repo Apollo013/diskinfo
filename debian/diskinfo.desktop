@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=diskinfo
+GenericName=Disk Health Monitor
+Comment=Overview of physical disks, partitions and SMART health data
+Exec=diskinfo-gui
+Icon=diskinfo
+Terminal=false
+Categories=System;Monitor;
+Keywords=disk;ssd;smart;health;hdd;nvme;sata;
+StartupNotify=true

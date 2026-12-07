@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.mo
+pkgroot/
+dist/
+*.po~

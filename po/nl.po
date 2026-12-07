@@ -1,0 +1,1267 @@
+# Dutch translations for diskinfo.
+# Copyright (C) 2026 Diskinfo Project
+# This file is distributed under the same license as the diskinfo package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: diskinfo 1.0.13\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 03:17+0100\n"
+"PO-Revision-Date: 2026-11-22 00:30+0100\n"
+"Last-Translator: Diskinfo Project\n"
+"Language-Team: Dutch <nl@li.org>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/diskinfo/backend.py:135
+msgid "NVMe"
+msgstr "NVMe"
+
+#: src/diskinfo/backend.py:161 src/diskinfo/smart/ata.py:676
+#: src/diskinfo/smart/ata.py:678
+msgid "not supported"
+msgstr "niet ondersteund"
+
+#: src/diskinfo/backend.py:190
+msgid "HDD"
+msgstr "HDD"
+
+#: src/diskinfo/backend.py:264 src/diskinfo/backend.py:270
+msgid "Unknown"
+msgstr "Onbekend"
+
+#: src/diskinfo/backend.py:268 src/diskinfo/smart/model.py:136
+msgid "Good"
+msgstr "Goed"
+
+#: src/diskinfo/backend.py:268 src/diskinfo/smart/model.py:137
+msgid "Caution"
+msgstr "Waarschuwing"
+
+#: src/diskinfo/backend.py:269 src/diskinfo/smart/model.py:138
+msgid "Bad"
+msgstr "Slecht"
+
+#: src/diskinfo/cli.py:25
+msgid "Overview of physical disks and their partitions."
+msgstr "Overzicht van fysieke schijven en hun partities."
+
+#: src/diskinfo/cli.py:26
+msgid ""
+"Examples:\n"
+"  diskinfo                        show all disks\n"
+"  diskinfo --json                 machine-readable output\n"
+"  diskinfo --device /dev/nvme0n1 show a single disk"
+msgstr ""
+"Voorbeelden:\n"
+"  diskinfo                        alle schijven tonen\n"
+"  diskinfo --json                 machineleesbare uitvoer\n"
+"  diskinfo --device /dev/nvme0n1 één schijf tonen"
+
+#: src/diskinfo/cli.py:34
+msgid "do not use colors"
+msgstr "geen kleuren gebruiken"
+
+#: src/diskinfo/cli.py:37
+msgid "output disks and partitions as JSON"
+msgstr "schijven en partities als JSON uitvoeren"
+
+#: src/diskinfo/cli.py:40
+msgid "also show loop and other virtual devices"
+msgstr "ook loop- en andere virtuele apparaten tonen"
+
+#: src/diskinfo/cli.py:43
+msgid "show only the given disk, e.g. /dev/nvme0n1"
+msgstr "alleen de opgegeven schijf tonen, bijv. /dev/nvme0n1"
+
+#: src/diskinfo/cli.py:46
+msgid "read full SMART data; asks for the sudo password if required"
+msgstr "volledige SMART-gegevens lezen; vraagt zo nodig het sudo-wachtwoord"
+
+#: src/diskinfo/cli.py:50
+msgid "open the graphical user interface"
+msgstr "de grafische gebruikersinterface openen"
+
+#: src/diskinfo/cli.py:53
+msgid "open the basic tkinter interface (fallback)"
+msgstr "eenvoudige tkinter-interface openen (fallback)"
+
+#: src/diskinfo/cli.py:130
+msgid ""
+"Error: 'sudo' was not found or could not be started; SMART data that "
+"requires root is unavailable."
+msgstr ""
+"Fout: 'sudo' is niet gevonden of kon niet worden gestart; SMART-gegevens die "
+"root vereisen zijn niet beschikbaar."
+
+#: src/diskinfo/cli.py:137
+msgid ""
+"Hint: SMART data for some disks requires root privileges; run 'diskinfo --"
+"smart' to read it via sudo."
+msgstr ""
+"Tip: SMART-gegevens van sommige schijven vereisen root-rechten; voer "
+"'diskinfo --smart' uit om ze via sudo te lezen."
+
+#: src/diskinfo/cli.py:148
+#, python-brace-format
+msgid "Error: '{tool}' was not found. Please install the '{package}' package."
+msgstr "Fout: '{tool}' is niet gevonden. Installeer het pakket '{package}'."
+
+#: src/diskinfo/cli.py:160
+msgid "Error: the graphical interface requires tkinter (package 'python3-tk')."
+msgstr "Fout: de grafische interface vereist tkinter (pakket 'python3-tk')."
+
+#: src/diskinfo/cli.py:169
+msgid ""
+"Error: the graphical interface requires PySide6 or PyQt6 (Debian package: "
+"python3-pyqt6)."
+msgstr ""
+"Fout: de grafische interface vereist PySide6 of PyQt6 (Debian-pakket: "
+"python3-pyqt6)."
+
+#: src/diskinfo/cli.py:178
+#, python-brace-format
+msgid "Error: {exc}"
+msgstr "Fout: {exc}"
+
+#: src/diskinfo/cli.py:184
+#, python-brace-format
+msgid "Error: disk '{device}' not found."
+msgstr "Fout: schijf '{device}' niet gevonden."
+
+#: src/diskinfo/cli.py:189
+#, python-brace-format
+msgid "Warning: {warning}"
+msgstr "Waarschuwing: {warning}"
+
+#: src/diskinfo/collect.py:41
+#, python-brace-format
+msgid "{cmd} did not respond within {sec} s"
+msgstr "{cmd} reageerde niet binnen {sec} s"
+
+#: src/diskinfo/collect.py:48
+#, python-brace-format
+msgid "{cmd} failed (exit {code}): {detail}"
+msgstr "{cmd} mislukt (exitcode {code}): {detail}"
+
+#: src/diskinfo/collect.py:88
+#, python-brace-format
+msgid ""
+"lsblk returned no usable device list ({error}). Please update util-linux."
+msgstr ""
+"lsblk leverde geen bruikbare apparatenlijst op ({error}). Werk util-linux "
+"bij."
+
+#: src/diskinfo/collect.py:321
+#, python-brace-format
+msgid "Could not determine filesystem usage for '{mountpoint}'."
+msgstr "Kan het bestandsgebruik voor '{mountpoint}' niet bepalen."
+
+#: src/diskinfo/desktop/app.py:29
+msgid "diskinfo – internal error"
+msgstr "diskinfo – interne fout"
+
+#: src/diskinfo/desktop/app.py:30
+msgid "An unexpected error occurred. diskinfo keeps running; details:"
+msgstr ""
+"Er is een onverwachte fout opgetreden. diskinfo blijft actief; details:"
+
+#: src/diskinfo/desktop/details.py:33
+msgid "Not available"
+msgstr "Niet beschikbaar"
+
+#: src/diskinfo/desktop/details.py:90
+msgid "Health Status"
+msgstr "Gezondheidsstatus"
+
+#: src/diskinfo/desktop/details.py:108 src/diskinfo/render.py:106
+msgid "Temperature"
+msgstr "Temperatuur"
+
+#: src/diskinfo/desktop/details.py:128
+#, python-brace-format
+msgid "Life remaining: {pct} %"
+msgstr "Resterende levensduur: {pct} %"
+
+#: src/diskinfo/desktop/details.py:130
+#, python-brace-format
+msgid "Life remaining: {pct}"
+msgstr "Resterende levensduur: {pct}"
+
+#: src/diskinfo/desktop/details.py:141
+msgid "Technical Information"
+msgstr "Technische informatie"
+
+#: src/diskinfo/desktop/details.py:151
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/diskinfo/desktop/details.py:152 src/diskinfo/render.py:129
+msgid "Serial Number"
+msgstr "Serienummer"
+
+#: src/diskinfo/desktop/details.py:153
+msgid "WWN"
+msgstr "WWN"
+
+#: src/diskinfo/desktop/details.py:154
+msgid "Interface"
+msgstr "Interface"
+
+#: src/diskinfo/desktop/details.py:155
+msgid "Transfer Mode"
+msgstr "Overdrachtsmodus"
+
+#: src/diskinfo/desktop/details.py:156
+msgid "Device Path"
+msgstr "Apparaatpad"
+
+#: src/diskinfo/desktop/details.py:166
+msgid "Operating Information"
+msgstr "Bedrijfsinformatie"
+
+#: src/diskinfo/desktop/details.py:176
+msgid "Total Host Reads"
+msgstr "Totaal host-lezingen"
+
+#: src/diskinfo/desktop/details.py:177 src/diskinfo/render.py:139
+msgid "Total Host Writes"
+msgstr "Totaal host-gegevens geschreven"
+
+#: src/diskinfo/desktop/details.py:178 src/diskinfo/render.py:154
+msgid "Rotation Rate"
+msgstr "Rotatiesnelheid"
+
+#: src/diskinfo/desktop/details.py:179
+msgid "Power On Count"
+msgstr "Inschakelcyclustelling"
+
+#: src/diskinfo/desktop/details.py:180 src/diskinfo/render.py:117
+#: src/diskinfo/smart/nvme.py:487
+msgid "Power On Hours"
+msgstr "Ingeschakelde uren"
+
+#: src/diskinfo/desktop/details.py:238 src/diskinfo/gui.py:172
+msgid "Partitions"
+msgstr "Partities"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "PARTITION"
+msgstr "PARTITIE"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "TOTAL"
+msgstr "TOTAAL"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "USED"
+msgstr "GEBRUIKT"
+
+#: src/diskinfo/desktop/details.py:245 src/diskinfo/render.py:28
+msgid "FREE"
+msgstr "VRIJ"
+
+#: src/diskinfo/desktop/details.py:246 src/diskinfo/render.py:29
+msgid "USAGE"
+msgstr "BEZETTING"
+
+#: src/diskinfo/desktop/details.py:246 src/diskinfo/render.py:29
+msgid "LABEL"
+msgstr "LABEL"
+
+#: src/diskinfo/desktop/details.py:246 src/diskinfo/render.py:29
+msgid "MOUNTPOINT"
+msgstr "AANKOPPELPUNT"
+
+#: src/diskinfo/desktop/details.py:275 src/diskinfo/render.py:74
+msgid "NOT MOUNTED"
+msgstr "NIET AANGEKOPPELD"
+
+#: src/diskinfo/desktop/details.py:361 src/diskinfo/gui.py:276
+#: src/diskinfo/render.py:259
+#, python-brace-format
+msgid "Disk size: {size}"
+msgstr "Schijfgrootte: {size}"
+
+#: src/diskinfo/desktop/mainwindow.py:85
+msgid "&File"
+msgstr "&Bestand"
+
+#: src/diskinfo/desktop/mainwindow.py:86
+msgid "&Quit"
+msgstr "&Afsluiten"
+
+#: src/diskinfo/desktop/mainwindow.py:91
+msgid "&Settings..."
+msgstr "&Instellingen..."
+
+#: src/diskinfo/desktop/mainwindow.py:95
+msgid "Export Diagnostic Report..."
+msgstr "Diagnoserapport exporteren..."
+
+#: src/diskinfo/desktop/mainwindow.py:100
+msgid "&Edit"
+msgstr "&Bewerken"
+
+#: src/diskinfo/desktop/mainwindow.py:101
+msgid "Copy Device Information"
+msgstr "Apparaatinformatie kopiëren"
+
+#: src/diskinfo/desktop/mainwindow.py:105
+msgid "Copy SMART Values"
+msgstr "SMART-waarden kopiëren"
+
+#: src/diskinfo/desktop/mainwindow.py:110
+msgid "&Function"
+msgstr "&Functie"
+
+#: src/diskinfo/desktop/mainwindow.py:112
+msgid "Refresh All Disks"
+msgstr "Alle schijven vernieuwen"
+
+#: src/diskinfo/desktop/mainwindow.py:118
+msgid "Automatic Refresh"
+msgstr "Automatisch vernieuwen"
+
+#: src/diskinfo/desktop/mainwindow.py:123
+msgid "Refresh Interval"
+msgstr "Vernieuwingsinterval"
+
+#: src/diskinfo/desktop/mainwindow.py:133
+#: src/diskinfo/desktop/mainwindow.py:543
+msgid "Manual"
+msgstr "Handmatig"
+
+#: src/diskinfo/desktop/mainwindow.py:144
+msgid "&Theme"
+msgstr "&Thema"
+
+#: src/diskinfo/desktop/mainwindow.py:146
+#: src/diskinfo/desktop/mainwindow.py:553
+msgid "Dark Theme"
+msgstr "Donker thema"
+
+#: src/diskinfo/desktop/mainwindow.py:147
+#: src/diskinfo/desktop/mainwindow.py:554
+msgid "Light Theme"
+msgstr "Licht thema"
+
+#: src/diskinfo/desktop/mainwindow.py:157
+msgid "&Disk"
+msgstr "&Schijf"
+
+#: src/diskinfo/desktop/mainwindow.py:159
+msgid "Select Disk"
+msgstr "Schijf selecteren"
+
+#: src/diskinfo/desktop/mainwindow.py:161
+msgid "Refresh Disk List"
+msgstr "Schijflijst vernieuwen"
+
+#: src/diskinfo/desktop/mainwindow.py:166 src/diskinfo/gui.py:150
+msgid "Read SMART Data with Root Privileges"
+msgstr "SMART-gegevens lezen met rootrechten"
+
+#: src/diskinfo/desktop/mainwindow.py:172
+#: src/diskinfo/desktop/mainwindow.py:173
+msgid "&Help"
+msgstr "&Help"
+
+#: src/diskinfo/desktop/mainwindow.py:177
+msgid "&About"
+msgstr "&Over"
+
+#: src/diskinfo/desktop/mainwindow.py:182
+msgid "&Language"
+msgstr "&Taal"
+
+#: src/diskinfo/desktop/mainwindow.py:223
+#: src/diskinfo/desktop/mainwindow.py:304
+msgid "Ready"
+msgstr "Klaar"
+
+#: src/diskinfo/desktop/mainwindow.py:235
+msgid "Waiting for administrator authorization..."
+msgstr "Wachten op autorisatie door de beheerder..."
+
+#: src/diskinfo/desktop/mainwindow.py:237 src/diskinfo/gui.py:119
+#: src/diskinfo/gui.py:235
+msgid "Loading..."
+msgstr "Laden..."
+
+#: src/diskinfo/desktop/mainwindow.py:404
+msgid "No disk selected."
+msgstr "Geen schijf geselecteerd."
+
+#: src/diskinfo/desktop/mainwindow.py:407
+msgid "Export Diagnostic Report"
+msgstr "Diagnoserapport exporteren"
+
+#: src/diskinfo/desktop/mainwindow.py:416
+#, python-brace-format
+msgid "Report exported to {path}"
+msgstr "Rapport geëxporteerd naar {path}"
+
+#: src/diskinfo/desktop/mainwindow.py:419
+msgid "Export failed"
+msgstr "Exporteren mislukt"
+
+#: src/diskinfo/desktop/mainwindow.py:449
+msgid "Information copied."
+msgstr "Informatie gekopieerd."
+
+#: src/diskinfo/desktop/mainwindow.py:454
+msgid "No SMART data available."
+msgstr "Geen SMART-gegevens beschikbaar."
+
+#: src/diskinfo/desktop/mainwindow.py:464
+msgid "SMART values copied."
+msgstr "SMART-waarden gekopieerd."
+
+#: src/diskinfo/desktop/mainwindow.py:487
+msgid "diskinfo Help"
+msgstr "diskinfo Help"
+
+#: src/diskinfo/desktop/mainwindow.py:488
+msgid ""
+"diskinfo shows physical disks, partitions and SMART health data.\n"
+"\n"
+"F5 refreshes all disks. The SMART table shows every attribute reported by "
+"the drive; double-click an attribute for an explanation.\n"
+"\n"
+"All SMART access is read-only."
+msgstr ""
+"diskinfo toont fysieke schijven, partities en SMART-gezondheidsgegevens.\n"
+"\n"
+"F5 vernieuwt alle schijven. De SMART-tabel toont elk attribuut dat door de "
+"schijf wordt gerapporteerd; dubbelklik op een attribuut voor een uitleg.\n"
+"\n"
+"Alle SMART-toegang is alleen-lezen."
+
+#: src/diskinfo/desktop/mainwindow.py:497
+msgid "About diskinfo"
+msgstr "Over diskinfo"
+
+#: src/diskinfo/desktop/mainwindow.py:498
+#, python-brace-format
+msgid ""
+"diskinfo {version}\n"
+"\n"
+"Disk and partition overview with SMART health diagnosis.\n"
+"Licensed under GPL-3.0-or-later."
+msgstr ""
+"diskinfo {version}\n"
+"\n"
+"Overzicht van schijven en partities met SMART-gezondheidsdiagnose.\n"
+"Gelicentieerd onder GPL-3.0-or-later."
+
+#: src/diskinfo/desktop/mainwindow.py:535
+msgid "Settings"
+msgstr "Instellingen"
+
+#: src/diskinfo/desktop/mainwindow.py:550
+msgid "Refresh interval"
+msgstr "Vernieuwingsinterval"
+
+#: src/diskinfo/desktop/mainwindow.py:557
+msgid "Theme"
+msgstr "Thema"
+
+#: src/diskinfo/desktop/smartview.py:95
+msgid "ID"
+msgstr "ID"
+
+#: src/diskinfo/desktop/smartview.py:96
+msgid "Attribute"
+msgstr "Attribuut"
+
+#: src/diskinfo/desktop/smartview.py:97
+msgid "Raw Value"
+msgstr "Raw-waarde"
+
+#: src/diskinfo/desktop/smartview.py:98 src/diskinfo/gui.py:157
+msgid "Value"
+msgstr "Waarde"
+
+#: src/diskinfo/desktop/smartview.py:171
+msgid "No description available for this attribute."
+msgstr "Geen beschrijving beschikbaar voor dit attribuut."
+
+#: src/diskinfo/gui.py:40 src/diskinfo/gui.py:273 src/diskinfo/render.py:256
+msgid "Unknown drive"
+msgstr "Onbekende schijf"
+
+#: src/diskinfo/gui.py:103
+msgid "Disks"
+msgstr "Schijven"
+
+#: src/diskinfo/gui.py:112
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+#: src/diskinfo/gui.py:139
+msgid "SMART"
+msgstr "SMART"
+
+#: src/diskinfo/gui.py:250 src/diskinfo/render.py:284
+msgid "No disks found."
+msgstr "Geen schijven gevonden."
+
+#: src/diskinfo/gui.py:275 src/diskinfo/render.py:258
+#, python-brace-format
+msgid "Device: {path}"
+msgstr "Apparaat: {path}"
+
+#: src/diskinfo/gui.py:306
+msgid "SMART data requires root privileges to read all values."
+msgstr "SMART-gegevens vereisen root-rechten om alle waarden te lezen."
+
+#: src/diskinfo/gui.py:315 src/diskinfo/render.py:265
+msgid "No partitions found"
+msgstr "Geen partities gevonden"
+
+#: src/diskinfo/privhelper.py:172
+msgid ""
+"pkexec was not found (package 'pkexec'); SMART data that requires root is "
+"unavailable."
+msgstr ""
+"pkexec niet gevonden (pakket 'pkexec'); SMART-gegevens waarvoor root nodig "
+"is, zijn niet beschikbaar."
+
+#: src/diskinfo/privhelper.py:209 src/diskinfo/privhelper.py:234
+msgid ""
+"Root authorization was cancelled or denied; SMART data that requires root is "
+"unavailable."
+msgstr ""
+"Root-autorisatie is geannuleerd of geweigerd; SMART-gegevens waarvoor root "
+"nodig is, zijn niet beschikbaar."
+
+#: src/diskinfo/privhelper.py:212
+#, python-brace-format
+msgid "The privileged SMART helper stopped unexpectedly: {detail}"
+msgstr "De bevoorrechte SMART-helper is onverwacht gestopt: {detail}"
+
+#: src/diskinfo/render.py:105 src/diskinfo/smart/nvme.py:423
+msgid "Critical Warning"
+msgstr "Kritieke waarschuwing"
+
+#: src/diskinfo/render.py:107 src/diskinfo/smart/nvme.py:440
+msgid "Available Spare"
+msgstr "Beschikbare reserve"
+
+#: src/diskinfo/render.py:108 src/diskinfo/smart/nvme.py:443
+msgid "Available Spare Threshold"
+msgstr "Drempel beschikbare reserve"
+
+#: src/diskinfo/render.py:109 src/diskinfo/smart/nvme.py:449
+msgid "Percentage Used"
+msgstr "Percentage gebruikt"
+
+#: src/diskinfo/render.py:110
+msgid "Life Remaining"
+msgstr "Resterende levensduur"
+
+#: src/diskinfo/render.py:111 src/diskinfo/smart/nvme.py:454
+msgid "Data Units Read"
+msgstr "Data-eenheden gelezen"
+
+#: src/diskinfo/render.py:112 src/diskinfo/smart/nvme.py:461
+msgid "Data Units Written"
+msgstr "Data-eenheden geschreven"
+
+#: src/diskinfo/render.py:113 src/diskinfo/smart/nvme.py:469
+msgid "Host Read Commands"
+msgstr "Host-leescommando's"
+
+#: src/diskinfo/render.py:114 src/diskinfo/smart/nvme.py:471
+msgid "Host Write Commands"
+msgstr "Host-schrijfcommando's"
+
+#: src/diskinfo/render.py:115 src/diskinfo/smart/nvme.py:473
+msgid "Controller Busy Time"
+msgstr "Controller-bezettingstijd"
+
+#: src/diskinfo/render.py:116 src/diskinfo/smart/nvme.py:474
+msgid "Power Cycles"
+msgstr "Voedingcycli"
+
+#: src/diskinfo/render.py:118 src/diskinfo/smart/nvme.py:476
+msgid "Unsafe Shutdowns"
+msgstr "Onveilige uitschakelingen"
+
+#: src/diskinfo/render.py:119 src/diskinfo/smart/nvme.py:492
+msgid "Media and Data Integrity Errors"
+msgstr "Media- en dataintegriteitsfouten"
+
+#: src/diskinfo/render.py:120
+msgid "Error Log Entries"
+msgstr "Foutenlogboekvermeldingen"
+
+#: src/diskinfo/render.py:121
+msgid "Warning Temperature Time"
+msgstr "Waarschuwings-temperatuurduur"
+
+#: src/diskinfo/render.py:122
+msgid "Critical Temperature Time"
+msgstr "Kritieke temperatuurduur"
+
+#: src/diskinfo/render.py:124 src/diskinfo/smart/nvme.py:523
+msgid "Thermal Management Temperature 1 Transition Count"
+msgstr "Thermisch beheer 1: aantal overgangen"
+
+#: src/diskinfo/render.py:126 src/diskinfo/smart/nvme.py:525
+msgid "Thermal Management Temperature 2 Transition Count"
+msgstr "Thermisch beheer 2: aantal overgangen"
+
+#: src/diskinfo/render.py:127 src/diskinfo/smart/nvme.py:527
+msgid "Thermal Management Time 1"
+msgstr "Thermisch beheer tijd 1"
+
+#: src/diskinfo/render.py:128 src/diskinfo/smart/nvme.py:529
+msgid "Thermal Management Time 2"
+msgstr "Thermisch beheer tijd 2"
+
+#: src/diskinfo/render.py:130
+msgid "Firmware Revision"
+msgstr "Firmware-revisie"
+
+#: src/diskinfo/render.py:131
+msgid "Namespace EUI-64"
+msgstr "Namespace EUI-64"
+
+#: src/diskinfo/render.py:132
+msgid "Namespace NGUID"
+msgstr "Namespace NGUID"
+
+#: src/diskinfo/render.py:133
+msgid "SMART Overall Health"
+msgstr "SMART-algemene gezondheid"
+
+#: src/diskinfo/render.py:134
+msgid "Reallocated Sector Count"
+msgstr "Aantal opnieuw toegewezen sectoren"
+
+#: src/diskinfo/render.py:135
+msgid "Current Pending Sector Count"
+msgstr "Huidige uitstaande sectoren"
+
+#: src/diskinfo/render.py:136
+msgid "Offline Uncorrectable"
+msgstr "Offline niet corrigeerbaar"
+
+#: src/diskinfo/render.py:137
+msgid "Power Cycle Count"
+msgstr "Aantal voedingcycli"
+
+#: src/diskinfo/render.py:138
+msgid "SSD Wear Level"
+msgstr "SSD-slijtagniveau"
+
+#: src/diskinfo/render.py:140
+msgid "Host Reads"
+msgstr "Host-lezingen"
+
+#: src/diskinfo/render.py:141
+msgid "Start/Stop Count"
+msgstr "Start/stop-telling"
+
+#: src/diskinfo/render.py:142
+msgid "Spin Retry Count"
+msgstr "Spin-herhalingstelling"
+
+#: src/diskinfo/render.py:143
+msgid "Calibration Retry Count"
+msgstr "Kalibratie-herhalingstelling"
+
+#: src/diskinfo/render.py:144
+msgid "Command Timeout Count"
+msgstr "Commando-time-out-telling"
+
+#: src/diskinfo/render.py:145
+msgid "Power-Off Retract Count"
+msgstr "Uitschakeling-retracttelling"
+
+#: src/diskinfo/render.py:146
+msgid "Load/Unload Cycle Count"
+msgstr "Laad/los-cyclustelling"
+
+#: src/diskinfo/render.py:147
+msgid "Reallocation Event Count"
+msgstr "Herallocatie-gebeurtenistelling"
+
+#: src/diskinfo/render.py:148
+msgid "Interface CRC Error Count"
+msgstr "Interface-CRC-fouttelling"
+
+#: src/diskinfo/render.py:149
+msgid "Total Uncorrected Errors"
+msgstr "Totaal niet-gecorrigeerde fouten"
+
+#: src/diskinfo/render.py:150
+msgid "Airflow Temperature"
+msgstr "Luchtstroomtemperatuur"
+
+#: src/diskinfo/render.py:151
+msgid "ATA Version"
+msgstr "ATA-versie"
+
+#: src/diskinfo/render.py:152
+msgid "SATA Speed"
+msgstr "SATA-snelheid"
+
+#: src/diskinfo/render.py:153
+msgid "Logical Sector Size"
+msgstr "Logische sector grootte"
+
+#: src/diskinfo/render.py:155
+msgid "Form Factor"
+msgstr "Vormfactor"
+
+#: src/diskinfo/render.py:156
+msgid "48-bit LBA"
+msgstr "48-bit LBA"
+
+#: src/diskinfo/render.py:157
+msgid "NCQ"
+msgstr "NCQ"
+
+#: src/diskinfo/render.py:158
+msgid "TRIM"
+msgstr "TRIM"
+
+#: src/diskinfo/render.py:159
+msgid "NV Cache"
+msgstr "NV-cache"
+
+#: src/diskinfo/render.py:160
+msgid "Device Sleep"
+msgstr "Apparaatsluimer"
+
+#: src/diskinfo/render.py:161
+msgid "ATA Streaming"
+msgstr "ATA-streaming"
+
+#: src/diskinfo/render.py:162
+msgid "General Purpose Logging"
+msgstr "Algemene logging"
+
+#: src/diskinfo/render.py:163
+msgid "AAM"
+msgstr "AAM"
+
+#: src/diskinfo/render.py:164
+msgid "APM"
+msgstr "APM"
+
+#: src/diskinfo/render.py:171 src/diskinfo/smart/nvme.py:518
+#, python-brace-format
+msgid "Temperature Sensor {n}"
+msgstr "Temperatuursensor {n}"
+
+#: src/diskinfo/render.py:180 src/diskinfo/smart/ata.py:939
+#, python-brace-format
+msgid "Attribute 0x{id:02X}"
+msgstr "Attribuut 0x{id:02X}"
+
+#: src/diskinfo/render.py:186
+msgid "OK"
+msgstr "OK"
+
+#: src/diskinfo/render.py:187
+msgid "WARNING"
+msgstr "WAARSCHUWING"
+
+#: src/diskinfo/render.py:188
+msgid "CRITICAL"
+msgstr "KRITIEK"
+
+#: src/diskinfo/render.py:189
+msgid "NOT AVAILABLE"
+msgstr "NIET BESCHIKBAAR"
+
+#: src/diskinfo/render.py:274
+msgid "DISKINFO - Disk overview"
+msgstr "DISKINFO - Schijvenoverzicht"
+
+#: src/diskinfo/smart/ata.py:113 src/diskinfo/smart/nvme.py:169
+#, python-brace-format
+msgid "cannot open {path}: {err}"
+msgstr "kan {path} niet openen: {err}"
+
+#: src/diskinfo/smart/ata.py:130 src/diskinfo/smart/ata.py:159
+#, python-brace-format
+msgid "ATA SMART command 0x{feat:02x} failed: {err}"
+msgstr "ATA SMART-commando 0x{feat:02x} mislukt: {err}"
+
+#: src/diskinfo/smart/ata.py:135
+#, python-brace-format
+msgid "ATA SMART command 0x{feat:02x} reported an error status"
+msgstr "ATA SMART-commando 0x{feat:02x} meldde een foutstatus"
+
+#: src/diskinfo/smart/ata.py:213
+#, python-brace-format
+msgid "ATA IDENTIFY DEVICE failed: {err}"
+msgstr "ATA IDENTIFY DEVICE mislukt: {err}"
+
+#: src/diskinfo/smart/ata.py:217
+msgid "ATA IDENTIFY DEVICE reported an error status"
+msgstr "ATA IDENTIFY DEVICE meldde een foutstatus"
+
+#: src/diskinfo/smart/ata.py:658
+#, python-brace-format
+msgid "{temp} °C (min/max {low}/{high} °C)"
+msgstr "{temp} °C (min/max {low}/{high} °C)"
+
+#: src/diskinfo/smart/ata.py:676
+msgid "supported"
+msgstr "ondersteund"
+
+#: src/diskinfo/smart/ata.py:680
+msgid "enabled"
+msgstr "ingeschakeld"
+
+#: src/diskinfo/smart/ata.py:680
+msgid "disabled"
+msgstr "uitgeschakeld"
+
+#: src/diskinfo/smart/ata.py:782
+msgid "vendor-specific attribute"
+msgstr "fabrikantspecifiek attribuut"
+
+#: src/diskinfo/smart/ata.py:797 src/diskinfo/smart/ata.py:808
+msgid "interpreted as LBA count"
+msgstr "geïnterpreteerd als LBA-telling"
+
+#: src/diskinfo/smart/explain.py:15
+msgid ""
+"Number of read errors corrected by ECC. High raw values are common on many "
+"drives; the normalized value is the meaningful one."
+msgstr ""
+"Aantal door ECC gecorrigeerde leesfouten. Hoge raw-waarden zijn gebruikelijk "
+"bij veel schijven; de genormaliseerde waarde is de betekenisvolle."
+
+#: src/diskinfo/smart/explain.py:18
+msgid "Overall throughput performance of the drive."
+msgstr "Totale throughput-prestaties van de schijf."
+
+#: src/diskinfo/smart/explain.py:19
+msgid "Time the spindle needs to reach operating speed (rotating drives only)."
+msgstr ""
+"Tijd die de spil nodig heeft omloopsnelheid te bereiken (alleen roterende "
+"schijven)."
+
+#: src/diskinfo/smart/explain.py:21
+msgid "Number of start/stop cycles of the spindle (rotating drives only)."
+msgstr "Aantal start/stop-cycli van de spil (alleen roterende schijven)."
+
+#: src/diskinfo/smart/explain.py:23
+msgid ""
+"Sectors that had to be remapped to the spare area after read errors. Growing "
+"values indicate surface defects; on SSDs this is usually a placeholder."
+msgstr ""
+"Sectoren die na leesfouten naar het reservegebied moeten worden herverdeeld. "
+"Stijgende waarden wijzen op oppervlakdefecten; bij SSD's meestal een "
+"plaatshouder."
+
+#: src/diskinfo/smart/explain.py:26
+msgid "Number of retries needed to spin up (rotating drives only)."
+msgstr "Aantal pogingen nodig om op te starten (alleen roterende schijven)."
+
+#: src/diskinfo/smart/explain.py:28
+msgid "Seek positioning errors of the head actuator (rotating drives only)."
+msgstr "Seek-positioneerfouten van de kopactuator (alleen roterende schijven)."
+
+#: src/diskinfo/smart/explain.py:30
+msgid "Average seek time performance (rotating drives only)."
+msgstr "Gemiddelde seek-tijdprestatie (alleen roterende schijven)."
+
+#: src/diskinfo/smart/explain.py:32
+msgid "Total time the drive has been powered on, in hours."
+msgstr "Totale tijd dat de schijf aan stond, in uren."
+
+#: src/diskinfo/smart/explain.py:33
+msgid "Number of spin retries (rotating drives only)."
+msgstr "Aantal spin-pogingen (alleen roterende schijven)."
+
+#: src/diskinfo/smart/explain.py:35
+msgid "Number of head calibration retries (rotating drives only)."
+msgstr "Aantal kopijkalibratie-pogingen (alleen roterende schijven)."
+
+#: src/diskinfo/smart/explain.py:37
+msgid "Number of power-on cycles of the drive."
+msgstr "Aantal inschakelcycli van de schijf."
+
+#: src/diskinfo/smart/explain.py:38 src/diskinfo/smart/explain.py:50
+msgid "Number of head park events at power-off."
+msgstr "Aantal kop-parkeergebeurtenissen bij uitschakelen."
+
+#: src/diskinfo/smart/explain.py:39 src/diskinfo/smart/explain.py:51
+msgid "Number of head load/unload cycles."
+msgstr "Aantal kop-laad-/loscycli."
+
+#: src/diskinfo/smart/explain.py:40
+msgid "Temperature reported by the drive firmware."
+msgstr "Temperatuur gerapporteerd door firmware van de schijf."
+
+#: src/diskinfo/smart/explain.py:41
+msgid ""
+"Errors reported by the drive that could not be corrected by ECC. On Mtron "
+"drives this attribute instead carries the wear-level indicator."
+msgstr ""
+"Door de schijf gemelde fouten die ECC niet kon corrigeren. Bij Mtron-"
+"schijven bevat dit attribuut in plaats daarvan de slijtage-indicator."
+
+#: src/diskinfo/smart/explain.py:44
+msgid "Commands aborted because they timed out."
+msgstr "Afgebroken commando's wegens timeout."
+
+#: src/diskinfo/smart/explain.py:45
+msgid "Emergency head parking events triggered by shock sensors."
+msgstr "Noodkopparkeer-gebeurtenissen geactiveerd door schoksensoren."
+
+#: src/diskinfo/smart/explain.py:47
+msgid "Airflow or drive temperature reported by the firmware."
+msgstr "Luchtstroom of schijftemperatuur gerapporteerd door firmware."
+
+#: src/diskinfo/smart/explain.py:49
+msgid "Shock sensor events of the free-fall protection."
+msgstr "Schokgebeurtenissen van de valbescherming."
+
+#: src/diskinfo/smart/explain.py:52
+msgid "Composite temperature of the drive."
+msgstr "Samengestelde temperatuur van de schijf."
+
+#: src/diskinfo/smart/explain.py:53
+msgid "Errors corrected by the hardware ECC engine."
+msgstr "Fouten gecorrigeerd door de hardware-ECC-engine."
+
+#: src/diskinfo/smart/explain.py:54
+msgid "Number of reallocation events (groups of sectors remapped at once)."
+msgstr ""
+"Aantal herverdelingsgebeurtenissen (groepen sectoren tegelijk herverdeeld)."
+
+#: src/diskinfo/smart/explain.py:56
+msgid ""
+"Sectors that could not be read and are waiting to be reallocated on the next "
+"access. On SSDs this is usually a placeholder value."
+msgstr ""
+"Sectoren die niet gelezen konden worden en bij de volgende toegang worden "
+"herverdeeld. Bij SSD's meestal een plaatshouder."
+
+#: src/diskinfo/smart/explain.py:59
+msgid ""
+"Sectors that could not be recovered by the offline scan. On SSDs this is "
+"usually a placeholder value."
+msgstr ""
+"Sectoren die de offline-scan niet kon herstellen. Bij SSD's meestal een "
+"plaatshouder."
+
+#: src/diskinfo/smart/explain.py:62
+msgid ""
+"Communication errors detected on the SATA interface (cable or connector "
+"issues)."
+msgstr ""
+"Communicatiefouten gedetecteerd op de SATA-interface (kabel- of "
+"connectorproblemen)."
+
+#: src/diskinfo/smart/explain.py:64
+msgid "Read errors that could be recovered by retries."
+msgstr "Leesfouten die door pogingen hersteld konden worden."
+
+#: src/diskinfo/smart/explain.py:65
+msgid "Time the heads spent flying over the media (Seagate drives)."
+msgstr "Tijd die de koppen boven het medium vlogen (Seagate-schijven)."
+
+#: src/diskinfo/smart/explain.py:67
+msgid "Total amount of data written by the host."
+msgstr "Totale hoeveelheid door de host geschreven data."
+
+#: src/diskinfo/smart/explain.py:68
+msgid "Total amount of data read by the host."
+msgstr "Totale hoeveelheid door de host gelezen data."
+
+#: src/diskinfo/smart/explain.py:69
+msgid "Total number of logical blocks written."
+msgstr "Totaal aantal geschreven logische blokken."
+
+#: src/diskinfo/smart/explain.py:70
+msgid ""
+"Remaining reserve NAND blocks available for wear leveling and bad-block "
+"replacement."
+msgstr ""
+"Resterende reserve-NAND-blokken voor wear leveling en defecte-blok-"
+"vervanging."
+
+#: src/diskinfo/smart/explain.py:72
+msgid "Number of NAND program failures."
+msgstr "Aantal NAND-programmeerfouten."
+
+#: src/diskinfo/smart/explain.py:73
+msgid "Total number of errors that could not be corrected."
+msgstr "Totaal aantal niet-corrigeerbare fouten."
+
+#: src/diskinfo/smart/explain.py:74
+msgid "Number of times the SATA link negotiated a lower transfer speed."
+msgstr ""
+"Aantal keren dat de SATA-link een lagere overdrachtssnelheid onderhandelde."
+
+#: src/diskinfo/smart/explain.py:76
+msgid ""
+"Airflow or head flying hours depending on the vendor (e.g. Seagate reports "
+"head flying hours)."
+msgstr ""
+"Luchtstroom- of kopvlieguren afhankelijk van de fabrikant (bijv. Seagate "
+"rapporteert kopvlieguren)."
+
+#: src/diskinfo/smart/explain.py:78
+msgid ""
+"Vendor-specific wear/life attribute (Western Digital/SanDisk): remaining "
+"life is derived from the raw value."
+msgstr ""
+"Fabrikant-specifiek slijtage/levensduur-attribuut (Western Digital/SanDisk): "
+"resterende levensduur wordt uit de raw-waarde afgeleid."
+
+#: src/diskinfo/smart/explain.py:81 src/diskinfo/smart/explain.py:85
+msgid ""
+"Vendor-specific wear/life attribute; the normalized value usually represents "
+"the remaining life percentage."
+msgstr ""
+"Fabrikant-specifiek slijtage/levensduur-attribuut; de genormaliseerde waarde "
+"vertegenwoordigt meestal het resterende levensduurpercentage."
+
+#: src/diskinfo/smart/explain.py:84
+msgid "Vendor-specific wear/life attribute (Plextor)."
+msgstr "Fabrikant-specifiek slijtage/levensduur-attribuut (Plextor)."
+
+#: src/diskinfo/smart/explain.py:88
+msgid "Vendor-specific wear/life attribute (Kioxia/Toshiba)."
+msgstr "Fabrikant-specifiek slijtage/levensduur-attribuut (Kioxia/Toshiba)."
+
+#: src/diskinfo/smart/explain.py:90
+msgid ""
+"Vendor-specific wear/life attribute; the normalized value usually represents "
+"the remaining life percentage (e.g. Samsung)."
+msgstr ""
+"Fabrikant-specifiek slijtage/levensduur-attribuut; de genormaliseerde waarde "
+"vertegenwoordigt meestal het resterende levensduurpercentage (bijv. Samsung)."
+
+#: src/diskinfo/smart/explain.py:93
+msgid "Vendor-specific wear/life attribute (Samsung)."
+msgstr "Fabrikant-specifiek slijtage/levensduur-attribuut (Samsung)."
+
+#: src/diskinfo/smart/explain.py:94
+msgid "Vendor-specific wear/life attribute (Micron/Crucial)."
+msgstr "Fabrikant-specifiek slijtage/levensduur-attribuut (Micron/Crucial)."
+
+#: src/diskinfo/smart/explain.py:99
+msgid ""
+"Vendor-specific SMART attribute; the raw value is shown without "
+"interpretation."
+msgstr ""
+"Fabrikant-specifiek SMART-attribuut; de raw-waarde wordt zonder "
+"interpretatie getoond."
+
+#: src/diskinfo/smart/explain.py:107
+msgid ""
+"Bitfield of critical warnings reported by the controller; any non-zero bit "
+"means the drive reports a problem."
+msgstr ""
+"Bitveld van kritieke waarschuwingen gerapporteerd door de controller; elke "
+"gezette bit betekent een probleem."
+
+#: src/diskinfo/smart/explain.py:111
+msgid "Composite temperature measured by the controller, in degrees Celsius."
+msgstr ""
+"Samengestelde temperatuur gemeten door de controller, in graden Celsius."
+
+#: src/diskinfo/smart/explain.py:113
+msgid "Percentage of spare capacity remaining for the NAND, in percent."
+msgstr "Percentage resterende reservecapaciteit voor de NAND, in procent."
+
+#: src/diskinfo/smart/explain.py:115
+msgid "Threshold below which the controller raises a critical warning."
+msgstr "Drempel waaronder de controller een kritieke waarschuwing geeft."
+
+#: src/diskinfo/smart/explain.py:118
+msgid "Percentage of the rated endurance already consumed, in percent."
+msgstr "Percentage van de nominale duurzaamheid al verbruikt, in procent."
+
+#: src/diskinfo/smart/explain.py:120
+msgid "Remaining life derived as 100 minus Percentage Used."
+msgstr "Resterende levensduur afgeleid als 100 minus Percentage Used."
+
+#: src/diskinfo/smart/explain.py:122
+msgid "Total data read by the host, in units of 512,000 bytes."
+msgstr "Totale door de host gelezen data, in eenheden van 512.000 bytes."
+
+#: src/diskinfo/smart/explain.py:124
+msgid "Total data written by the host, in units of 512,000 bytes."
+msgstr "Totale door de host geschreven data, in eenheden van 512.000 bytes."
+
+#: src/diskinfo/smart/explain.py:126
+msgid "Total number of read commands issued by the host."
+msgstr "Totaal aantal door de host uitgegeven leescommando's."
+
+#: src/diskinfo/smart/explain.py:128
+msgid "Total number of write commands issued by the host."
+msgstr "Totaal aantal door de host uitgegeven schrijfcommando's."
+
+#: src/diskinfo/smart/explain.py:130
+msgid "Total time the controller was busy processing commands, in minutes."
+msgstr ""
+"Totale tijd dat de controller bezig was met commandoverwerking, in minuten."
+
+#: src/diskinfo/smart/explain.py:133
+msgid "Number of power cycles of the controller."
+msgstr "Aantal inschakelcycli van de controller."
+
+#: src/diskinfo/smart/explain.py:135
+msgid "Total time the controller has been powered on, in hours."
+msgstr "Totale tijd dat de controller aan stond, in uren."
+
+#: src/diskinfo/smart/explain.py:137
+msgid "Number of shutdowns without a proper flush/notify command."
+msgstr "Aantal afsluitingen zonder correct flush/notify-commando."
+
+#: src/diskinfo/smart/explain.py:139
+msgid "Number of media and data integrity errors reported by the controller."
+msgstr "Aantal door de controller gemelde media- en data-integriteitsfouten."
+
+#: src/diskinfo/smart/explain.py:141
+msgid "Number of entries in the controller error log."
+msgstr "Aantal vermeldingen in het controller-foutenlogboek."
+
+#: src/diskinfo/smart/explain.py:143
+msgid ""
+"Total time the composite temperature stayed above the warning threshold, in "
+"minutes."
+msgstr ""
+"Totale tijd dat de samengestelde temperatuur boven de waarschuwingsdrempel "
+"bleef, in minuten."
+
+#: src/diskinfo/smart/explain.py:147
+msgid ""
+"Total time the composite temperature stayed above the critical threshold, in "
+"minutes."
+msgstr ""
+"Totale tijd dat de samengestelde temperatuur boven de kritieke drempel "
+"bleef, in minuten."
+
+#: src/diskinfo/smart/explain.py:151
+msgid ""
+"Number of times the controller entered thermal management state 1 (light "
+"throttling)."
+msgstr ""
+"Aantal keren dat de controller thermische beheerstatus 1 (lichte beperking) "
+"heeft geactiveerd."
+
+#: src/diskinfo/smart/explain.py:154
+msgid ""
+"Number of times the controller entered thermal management state 2 (heavy "
+"throttling)."
+msgstr ""
+"Aantal keren dat de controller thermische beheerstatus 2 (sterke beperking) "
+"heeft geactiveerd."
+
+#: src/diskinfo/smart/explain.py:157
+msgid "Time spent in thermal management state 1, in seconds."
+msgstr "Tijd in thermische beheerstatus 1, in seconden."
+
+#: src/diskinfo/smart/explain.py:159
+msgid "Time spent in thermal management state 2, in seconds."
+msgstr "Tijd in thermische beheerstatus 2, in seconden."
+
+#: src/diskinfo/smart/explain.py:163
+msgid ""
+"Additional temperature sensor value reported by the controller, in degrees "
+"Celsius."
+msgstr ""
+"Extra temperatuurssensorwaarde gerapporteerd door de controller, in graden "
+"Celsius."
+
+#: src/diskinfo/smart/explain.py:167
+msgid ""
+"NVMe SMART/Health log field; the value is read directly from the controller."
+msgstr ""
+"NVMe SMART/Health logboekveld; de waarde wordt direct van de controller "
+"gelezen."
+
+#: src/diskinfo/smart/__init__.py:58
+#, python-brace-format
+msgid "SMART query failed unexpectedly: {err}"
+msgstr "SMART-query is onverwacht mislukt: {err}"
+
+#: src/diskinfo/smart/nvme.py:179
+#, python-brace-format
+msgid "NVMe admin command 0x{op:02x} failed: {err}"
+msgstr "NVMe-beheercommando 0x{op:02x} mislukt: {err}"
+
+#: src/diskinfo/smart/nvme.py:241
+msgid "available spare below threshold"
+msgstr "beschikbare reserve onder drempel"
+
+#: src/diskinfo/smart/nvme.py:242
+msgid "temperature above threshold"
+msgstr "temperatuur boven drempel"
+
+#: src/diskinfo/smart/nvme.py:243
+msgid "reliability degraded"
+msgstr "betrouwbaarheid verslechterd"
+
+#: src/diskinfo/smart/nvme.py:244
+msgid "media read-only"
+msgstr "media alleen-lezen"
+
+#: src/diskinfo/smart/nvme.py:245
+msgid "volatile memory backup failed"
+msgstr "back-up van vlottend geheugen mislukt"
+
+#: src/diskinfo/smart/nvme.py:246
+msgid "persistent memory read-only"
+msgstr "persistent geheugen alleen-lezen"
+
+#: src/diskinfo/smart/nvme.py:247
+msgid "indeterminate controller personality"
+msgstr "onbepaalde controller-persoonlijkheid"
+
+#: src/diskinfo/smart/nvme.py:311
+msgid "specified endurance exceeded"
+msgstr "gespecificeerde levensduur overschreden"
+
+#: src/diskinfo/smart/nvme.py:431
+msgid "Composite Temperature"
+msgstr "Samengestelde temperatuur"
+
+#: src/diskinfo/smart/nvme.py:497
+msgid "Error Information Log Entries"
+msgstr "Foutenlogboekvermeldingen"
+
+#: src/diskinfo/smart/nvme.py:504
+msgid "Warning Composite Temperature Time"
+msgstr "Waarschuwingsduur samengestelde temperatuur"
+
+#: src/diskinfo/smart/nvme.py:506
+msgid "Critical Composite Temperature Time"
+msgstr "Kritieke duur samengestelde temperatuur"
+
+#: src/diskinfo/smart/nvme.py:553
+#, python-brace-format
+msgid "'{path}' is not an NVMe namespace device."
+msgstr "'{path}' is geen NVMe-namespace-apparaat."
+
+#: src/diskinfo/smart/nvme.py:563
+#, python-brace-format
+msgid "SMART log page read failed: {err}"
+msgstr "lezen van SMART-logpagina mislukt: {err}"
+
+#: src/diskinfo/smart/nvme.py:571
+msgid "empty identify data"
+msgstr "lege identificatiegegevens"
+
+#: src/diskinfo/smart/nvme.py:575
+#, python-brace-format
+msgid "Controller identify data unavailable: {err}"
+msgstr "Identificatiegegevens van de controller niet beschikbaar: {err}"

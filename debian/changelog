@@ -1,0 +1,107 @@
+diskinfo (1.0.18) unstable; urgency=low
+
+  * Erster GitHub-Release
+
+ -- Diskinfo Project <diskinfo@localhost>  Mon, 07 Dec 2026 12:36:17 +0100
+
+diskinfo (1.0.17) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sun, 22 Nov 2026 00:59:02 +0100
+
+diskinfo (1.0.16) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sun, 22 Nov 2026 00:50:41 +0100
+
+diskinfo (1.0.15) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sun, 22 Nov 2026 00:49:18 +0100
+
+diskinfo (1.0.14) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sun, 22 Nov 2026 00:30:39 +0100
+
+diskinfo (1.0.13) unstable; urgency=low
+
+  * SATA-Temperatur (gepackte 0xC2-Bytes), Min/Max, Zähler-Werte, übersetzte Attributnamen
+
+ -- Diskinfo Project <diskinfo@localhost>  Sun, 22 Nov 2026 00:27:11 +0100
+
+diskinfo (1.0.12) unstable; urgency=low
+
+  * SATA-Temperatur (gepackter 0xC2-Rohwert) korrigiert; Theme-Fehler behoben; kontrastreicheres Layout
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 22:58:55 +0100
+
+diskinfo (1.0.11) unstable; urgency=low
+
+  * GUI-Absturz unter PyQt6 behoben; SMART beim Start per pkexec-Helfer; Review-Fixes
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 22:37:17 +0100
+
+diskinfo (1.0.10) unstable; urgency=low
+
+  * Qt6-Desktop-Oberfläche (PySide6/PyQt6), SMART-Tabelle, i18n
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 22:14:07 +0100
+
+diskinfo (1.0.9) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 21:32:32 +0100
+
+diskinfo (1.0.8) unstable; urgency=low
+
+  * SMART-Gesamtzustand mit Bewertungswort und Lebensdauer; alle Sprachen vollständig
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 21:13:51 +0100
+
+diskinfo (1.0.7) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 21:05:13 +0100
+
+diskinfo (1.0.6) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 20:42:43 +0100
+
+diskinfo (1.0.4) unstable; urgency=low
+
+  * Automatischer Build
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 20:10:38 +0100
+
+diskinfo (1.0.3) unstable; urgency=low
+
+  * Fix: NVMe-Datenpuffer-Lebensdauer (Segfault unter sudo)
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 19:10:17 +0100
+
+diskinfo (1.0.2) unstable; urgency=low
+
+  * Test-Build fuer Versionsinkrement
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 18:34:03 +0100
+
+diskinfo (1.0.1) unstable; urgency=low
+
+  * Eigene SMART-Engine (NVMe + ATA) hinzugefügt
+
+ -- Diskinfo Project <diskinfo@localhost>  Sat, 21 Nov 2026 18:33:37 +0100
+
+diskinfo (1.0.0) unstable; urgency=medium
+
+  * Initial release.
+
+ -- Diskinfo Project <diskinfo@localhost>  Thu, 19 Nov 2026 00:00:00 +0000
